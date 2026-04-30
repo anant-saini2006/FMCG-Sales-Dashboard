@@ -1,0 +1,1201 @@
+Order ID,Order Date,Region,City,Channel,Product Category,Sub-Category,Brand,Product Name,Quantity Sold,Unit Price,Discount (%),Cost Price,Sales (Revenue),Profit
+ORD-00746,2023-01-01,North,Jaipur,Online,Personal Care,Oral Care,P&G,Oral-B Toothbrush,17,42.0,5,30.16,678.3,191.22
+ORD-00597,2023-01-02,North,Jaipur,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,42,78.37,5,57.93,3126.96,815.56
+ORD-00072,2023-01-03,West,Surat,Retail,Household,Home Care,Godrej,Good Knight Refill,14,68.12,5,38.44,906.0,394.74
+ORD-00619,2023-01-03,South,Hyderabad,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,7,109.09,15,60.62,649.09,288.4
+ORD-00316,2023-01-04,West,Mumbai,Online,Household,Cleaning,HUL,Surf Excel Matic 2kg,9,361.98,0,269.82,3257.82,829.44
+ORD-00045,2023-01-06,North,Jaipur,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,14,116.99,0,67.46,1637.86,693.42
+ORD-00417,2023-01-06,North,Agra,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,13,234.32,10,145.85,2741.54,1035.1
+ORD-00758,2023-01-06,West,Pune,Online,Food,Instant Food,HUL,Knorr Soup Mix,2,36.67,10,26.89,66.01,17.6
+ORD-00969,2023-01-06,South,Coimbatore,Retail,Food,Snacks,Parle,Parle-G Biscuits,15,9.53,0,6.22,142.95,49.65
+ORD-00050,2023-01-07,East,Patna,Distributor,Household,Paper Products,J&J,Stayfree Pads 28s,24,200.85,5,119.28,4579.38,1859.8
+ORD-00834,2023-01-08,North,Delhi,Online,Food,Staples,MDH,MDH Mixed Masala,14,80.16,5,51.67,1066.13,378.92
+ORD-00768,2023-01-09,South,Chennai,Online,Food,Staples,Tata,Tata Salt 1kg,6,24.24,5,17.14,138.17,40.47
+ORD-00092,2023-01-10,West,Ahmedabad,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,13,43.87,5,30.19,541.79,168.95
+ORD-00192,2023-01-10,East,Ranchi,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,13,335.65,20,217.76,3490.76,1226.06
+ORD-00750,2023-01-10,South,Kochi,Retail,Household,Home Care,Henkel,Pril Dish Liquid 750ml,16,110.18,0,61.28,1762.88,782.4
+ORD-00999,2023-01-10,East,Guwahati,Retail,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,14,158.55,0,108.77,2219.7,696.92
+ORD-00451,2023-01-11,North,Agra,Distributor,Beverages,Juices,Hector Bev,Paper Boat Aamras,42,29.91,0,21.97,1256.22,333.48
+ORD-00976,2023-01-12,East,Bhubaneswar,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,15,210.46,5,124.68,2999.05,1222.37
+ORD-00274,2023-01-13,East,Patna,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,2,117.1,15,64.8,199.07,88.91
+ORD-00282,2023-01-13,South,Chennai,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,16,417.25,0,296.51,6676.0,1931.84
+ORD-00561,2023-01-13,East,Guwahati,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,9,76.78,20,56.91,552.82,143.06
+ORD-00595,2023-01-13,West,Pune,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,5,57.1,5,39.44,271.22,83.89
+ORD-01147,2023-01-13,South,Hyderabad,Online,Household,Paper Products,P&G,Bounty Paper Towels,12,171.21,10,120.58,1849.07,546.8
+ORD-00910,2023-01-14,North,Lucknow,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,1,240.09,0,178.03,240.09,62.06
+ORD-00988,2023-01-14,South,Kochi,Distributor,Beverages,Juices,Dabur,Real Orange Juice 1L,29,118.09,20,85.22,2739.69,762.58
+ORD-00081,2023-01-15,West,Mumbai,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,15,253.69,0,186.85,3805.35,1002.6
+ORD-01044,2023-01-16,South,Chennai,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,10,127.17,10,85.27,1144.53,377.1
+ORD-00108,2023-01-17,South,Hyderabad,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,13,153.68,15,108.44,1698.16,499.9
+ORD-00222,2023-01-18,West,Pune,Online,Food,Instant Food,HUL,Knorr Soup Mix,8,34.09,20,24.31,218.18,62.59
+ORD-00922,2023-01-18,East,Ranchi,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,3,41.65,10,25.36,112.45,43.98
+ORD-01099,2023-01-18,West,Surat,Distributor,Food,Staples,ITC,Aashirvaad Atta 5kg,25,231.79,0,163.24,5794.75,1713.75
+ORD-00711,2023-01-19,East,Patna,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,8,28.6,0,18.19,228.8,83.28
+ORD-01159,2023-01-19,East,Bhubaneswar,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,15,237.52,10,146.25,3206.52,1232.15
+ORD-01198,2023-01-20,South,Bangalore,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,11,200.0,10,123.03,1980.0,762.0
+ORD-00017,2023-01-22,South,Coimbatore,Online,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,9,13.62,0,7.68,122.58,53.46
+ORD-00349,2023-01-23,South,Chennai,Online,Food,Staples,Tata,Tata Salt 1kg,17,25.68,0,19.23,436.56,109.65
+ORD-00774,2023-01-23,South,Hyderabad,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,19,34.58,0,25.49,657.02,172.71
+ORD-00446,2023-01-24,South,Bangalore,Retail,Food,Snacks,PepsiCo,Kurkure Masala,2,14.85,0,10.95,29.7,7.8
+ORD-00947,2023-01-24,West,Ahmedabad,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,2,36.36,10,22.17,65.45,25.54
+ORD-00375,2023-01-26,West,Pune,Online,Food,Snacks,Haldirams,Haldiram Bhujia,9,51.25,0,35.19,461.25,144.54
+ORD-00631,2023-01-30,North,Lucknow,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,46,64.04,20,44.55,2356.67,717.23
+ORD-00537,2023-01-31,North,Jaipur,Online,Household,Home Care,Godrej,Hit Spray 400ml,18,122.28,10,81.31,1980.94,663.71
+ORD-00546,2023-02-01,South,Kochi,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,10,296.14,10,188.65,2665.26,967.41
+ORD-00002,2023-02-02,North,Delhi,Online,Food,Instant Food,HUL,Knorr Soup Mix,12,35.76,20,21.24,343.3,139.39
+ORD-00643,2023-02-02,West,Mumbai,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,5,318.71,0,210.77,1593.55,539.7
+ORD-00927,2023-02-02,South,Coimbatore,Online,Household,Home Care,3M,Scotch Brite Scrub,15,35.19,5,22.89,501.46,175.27
+ORD-00974,2023-02-04,East,Ranchi,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,10,307.67,10,217.89,2769.03,808.02
+ORD-01120,2023-02-04,East,Guwahati,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,11,335.08,0,251.12,3685.88,923.56
+ORD-00805,2023-02-05,South,Kochi,Retail,Food,Staples,Tata,Tata Salt 1kg,1,24.86,0,17.51,24.86,7.35
+ORD-00338,2023-02-06,South,Hyderabad,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,10,182.49,15,118.89,1551.16,540.6
+ORD-00995,2023-02-06,East,Bhubaneswar,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,9,238.8,10,150.1,1934.28,718.47
+ORD-01094,2023-02-06,North,Agra,Online,Household,Home Care,Godrej,Good Knight Refill,1,67.6,5,40.29,64.22,25.94
+ORD-00529,2023-02-07,West,Surat,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,10,52.16,0,33.56,521.6,186.0
+ORD-00659,2023-02-07,South,Bangalore,Online,Food,Staples,Tata,Tata Salt 1kg,1,25.4,0,18.87,25.4,6.53
+ORD-00935,2023-02-08,East,Bhubaneswar,Online,Household,Cleaning,HUL,Surf Excel Matic 2kg,5,397.21,5,282.61,1886.75,544.35
+ORD-00178,2023-02-09,South,Hyderabad,Distributor,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,17,124.72,0,91.83,2120.24,559.13
+ORD-01082,2023-02-09,West,Mumbai,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,37,223.54,0,150.99,8270.98,2684.35
+ORD-01175,2023-02-10,East,Guwahati,Distributor,Household,Home Care,Godrej,Good Knight Refill,35,67.23,5,48.07,2235.4,637.07
+ORD-00594,2023-02-11,West,Nagpur,Online,Household,Home Care,Godrej,Good Knight Refill,2,69.67,5,46.1,132.37,44.78
+ORD-00885,2023-02-11,South,Kochi,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,7,198.24,15,113.74,1179.53,502.78
+ORD-00483,2023-02-12,East,Ranchi,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,10,72.4,10,50.72,651.6,195.12
+ORD-00505,2023-02-12,West,Ahmedabad,Online,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,7,13.93,0,9.11,97.51,33.74
+ORD-00156,2023-02-13,East,Ranchi,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,17,76.6,10,49.99,1171.98,407.13
+ORD-00630,2023-02-14,North,Chandigarh,Retail,Food,Snacks,Parle,Parle-G Biscuits,5,9.71,5,6.64,46.12,14.58
+ORD-00733,2023-02-15,West,Surat,Retail,Household,Home Care,3M,Scotch Brite Scrub,4,34.91,0,22.72,139.64,48.76
+ORD-01060,2023-02-15,South,Hyderabad,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,9,114.93,5,76.32,982.65,330.12
+ORD-00121,2023-02-16,South,Kochi,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,42,14.7,5,8.49,586.53,247.78
+ORD-00530,2023-02-17,North,Agra,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,9,225.69,5,133.18,1929.65,790.96
+ORD-00210,2023-02-18,East,Guwahati,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,18,39.63,5,23.25,677.67,280.1
+ORD-00030,2023-02-22,North,Jaipur,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,9,51.36,5,35.86,439.13,132.53
+ORD-00903,2023-02-22,South,Bangalore,Retail,Food,Instant Food,ITC,Yippee Noodles,9,14.19,10,8.04,114.94,49.82
+ORD-01188,2023-02-22,East,Kolkata,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,12,249.4,0,166.57,2992.8,993.96
+ORD-00984,2023-02-23,East,Kolkata,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,6,54.06,10,37.29,291.92,90.56
+ORD-01114,2023-02-23,South,Coimbatore,Distributor,Household,Paper Products,P&G,Bounty Paper Towels,41,176.89,20,101.44,5801.99,2474.76
+ORD-00342,2023-02-25,South,Bangalore,Distributor,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,8,135.11,15,82.86,918.75,355.3
+ORD-01090,2023-02-25,East,Guwahati,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,10,78.47,10,52.14,706.23,236.97
+ORD-01041,2023-02-26,North,Lucknow,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,11,150.79,0,106.03,1658.69,492.36
+ORD-00008,2023-02-27,South,Chennai,Distributor,Household,Home Care,Godrej,Good Knight Refill,11,67.98,10,46.3,673.0,214.63
+ORD-00090,2023-02-27,East,Patna,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,4,29.74,0,17.4,118.96,49.36
+ORD-00208,2023-02-27,South,Coimbatore,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,13,176.74,10,107.87,2067.86,805.78
+ORD-00302,2023-02-27,South,Coimbatore,Distributor,Household,Home Care,Godrej,Hit Spray 400ml,40,120.95,10,83.4,4354.2,1351.8
+ORD-00763,2023-02-27,North,Chandigarh,Distributor,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,34,123.02,5,87.04,3973.55,1162.15
+ORD-00337,2023-02-28,West,Ahmedabad,Retail,Food,Instant Food,ITC,Sunfeast Pasta,12,36.74,5,23.18,418.84,154.58
+ORD-01102,2023-03-02,West,Ahmedabad,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,1,58.93,10,35.57,53.04,21.02
+ORD-00288,2023-03-03,South,Hyderabad,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,14,295.82,10,220.36,3727.33,950.8
+ORD-00492,2023-03-03,East,Bhubaneswar,Distributor,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,4,86.32,0,54.19,345.28,128.52
+ORD-00656,2023-03-03,South,Hyderabad,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,10,36.2,10,26.14,325.8,90.54
+ORD-00472,2023-03-04,East,Ranchi,Distributor,Household,Home Care,Godrej,Good Knight Refill,27,72.27,5,40.34,1853.73,819.0
+ORD-00657,2023-03-07,South,Kochi,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,12,73.17,5,43.73,834.14,335.62
+ORD-01187,2023-03-07,South,Coimbatore,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,14,38.33,15,21.83,456.13,196.35
+ORD-00296,2023-03-08,South,Kochi,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,3,238.57,15,139.23,608.35,253.32
+ORD-00347,2023-03-08,North,Chandigarh,Distributor,Household,Paper Products,J&J,Stayfree Pads 28s,27,196.88,10,143.25,4784.18,1303.21
+ORD-00517,2023-03-08,East,Guwahati,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,5,128.88,5,86.66,612.18,200.54
+ORD-00800,2023-03-10,South,Kochi,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,10,256.38,20,162.04,2051.04,754.72
+ORD-00149,2023-03-11,East,Bhubaneswar,Distributor,Food,Instant Food,ITC,Yippee Noodles,28,13.49,10,8.33,339.95,130.03
+ORD-00275,2023-03-11,North,Chandigarh,Online,Food,Staples,MDH,MDH Mixed Masala,13,78.29,20,49.69,814.22,297.44
+ORD-00429,2023-03-11,West,Pune,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,18,36.59,20,20.2,526.9,236.02
+ORD-00015,2023-03-12,South,Bangalore,Retail,Beverages,Juices,ITC,B Natural Pomegranate,6,129.66,10,95.4,700.16,185.0
+ORD-00203,2023-03-12,West,Mumbai,Online,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,15,41.47,10,30.02,559.85,154.58
+ORD-00413,2023-03-12,South,Kochi,Online,Food,Snacks,PepsiCo,Kurkure Masala,13,15.03,20,10.75,156.31,44.51
+ORD-00036,2023-03-13,East,Patna,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,3,191.71,0,139.07,575.13,157.92
+ORD-00118,2023-03-13,South,Chennai,Online,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,11,34.84,0,21.33,383.24,148.61
+ORD-01173,2023-03-13,North,Delhi,Retail,Household,Paper Products,P&G,Bounty Paper Towels,13,186.52,0,138.31,2424.76,626.73
+ORD-00473,2023-03-14,East,Kolkata,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,10,15.05,5,9.86,142.97,49.31
+ORD-00533,2023-03-14,East,Ranchi,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,5,381.16,0,238.88,1905.8,711.4
+ORD-00074,2023-03-15,North,Lucknow,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,12,319.0,5,235.59,3636.6,950.87
+ORD-00851,2023-03-15,East,Patna,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,8,178.09,0,124.74,1424.72,426.8
+ORD-01143,2023-03-15,East,Guwahati,Retail,Food,Snacks,Parle,Parle-G Biscuits,9,9.68,5,6.03,82.76,31.21
+ORD-00044,2023-03-16,West,Surat,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,10,289.84,5,197.44,2753.48,877.8
+ORD-01039,2023-03-16,North,Chandigarh,Distributor,Household,Paper Products,J&J,Stayfree Pads 28s,30,203.37,20,150.36,4880.88,1272.24
+ORD-00161,2023-03-17,West,Pune,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,37,111.85,0,73.65,4138.45,1413.4
+ORD-00241,2023-03-17,West,Nagpur,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,18,203.26,10,113.29,3292.81,1457.51
+ORD-00772,2023-03-17,East,Kolkata,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,1,33.93,10,25.28,30.54,7.78
+ORD-00220,2023-03-18,North,Delhi,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,14,36.13,20,22.57,404.66,151.87
+ORD-00226,2023-03-18,East,Ranchi,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,15,47.58,5,27.54,678.01,285.57
+ORD-01081,2023-03-18,East,Bhubaneswar,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,8,132.24,0,96.33,1057.92,287.28
+ORD-00021,2023-03-19,West,Nagpur,Online,Food,Snacks,PepsiCo,Kurkure Masala,16,14.5,15,8.59,197.2,80.38
+ORD-00126,2023-03-20,North,Agra,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,8,282.35,0,166.43,2258.8,927.36
+ORD-00556,2023-03-20,East,Patna,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,16,199.8,0,116.87,3196.8,1326.88
+ORD-00603,2023-03-20,North,Lucknow,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,1,134.87,20,82.09,107.9,42.22
+ORD-00322,2023-03-22,West,Pune,Distributor,Beverages,Hot Beverages,HUL,Red Label Tea 500g,6,245.49,0,154.07,1472.94,548.52
+ORD-01155,2023-03-22,East,Patna,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,11,51.11,0,37.98,562.21,144.43
+ORD-00006,2023-03-23,South,Chennai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,6,280.22,10,191.68,1513.19,478.12
+ORD-00224,2023-03-24,North,Delhi,Retail,Household,Paper Products,P&G,Bounty Paper Towels,5,172.01,0,97.45,860.05,372.8
+ORD-00689,2023-03-25,West,Surat,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,20,78.64,0,58.21,1572.8,408.6
+ORD-01104,2023-03-25,North,Jaipur,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,5,367.16,0,216.43,1835.8,753.65
+ORD-00803,2023-03-26,South,Kochi,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,5,201.6,0,122.74,1008.0,394.3
+ORD-00987,2023-03-26,East,Ranchi,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,25,316.04,0,177.63,7901.0,3460.25
+ORD-01125,2023-03-27,South,Kochi,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,9,178.37,0,107.87,1605.33,634.5
+ORD-00289,2023-03-28,North,Agra,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,4,120.81,10,72.17,434.92,175.1
+ORD-00558,2023-03-28,South,Coimbatore,Distributor,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,40,35.95,5,22.94,1366.1,494.38
+ORD-00722,2023-03-28,North,Agra,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,16,176.11,0,116.3,2817.76,956.96
+ORD-01050,2023-03-28,North,Chandigarh,Distributor,Household,Home Care,Godrej,Good Knight Refill,28,72.54,10,40.54,1828.01,806.4
+ORD-00195,2023-03-30,West,Mumbai,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,9,31.31,0,19.62,281.79,105.21
+ORD-00534,2023-03-30,West,Surat,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,18,284.56,5,160.98,4865.98,2113.22
+ORD-00497,2023-03-31,West,Nagpur,Distributor,Beverages,Juices,PepsiCo,Tropicana Apple 1L,20,130.95,10,95.85,2357.1,631.8
+ORD-00840,2023-03-31,East,Ranchi,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,34,172.51,15,113.53,4985.54,1704.52
+ORD-00463,2023-04-02,South,Bangalore,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,17,76.48,0,54.17,1300.16,379.27
+ORD-00675,2023-04-02,East,Bhubaneswar,Distributor,Food,Snacks,Parle,Parle-G Biscuits,37,9.94,15,6.45,312.61,109.76
+ORD-00267,2023-04-04,North,Delhi,Online,Food,Snacks,Parle,Parle-G Biscuits,1,9.73,15,5.37,8.27,3.71
+ORD-00365,2023-04-04,East,Ranchi,Retail,Household,Home Care,Dabur,Odonil Air Freshener,12,77.44,5,47.73,882.82,338.69
+ORD-00891,2023-04-04,North,Jaipur,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,16,72.91,10,41.0,1049.9,459.5
+ORD-00263,2023-04-06,West,Ahmedabad,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,19,170.36,15,104.7,2751.31,1060.41
+ORD-00875,2023-04-06,South,Coimbatore,Online,Personal Care,Oral Care,P&G,Oral-B Toothbrush,13,41.23,0,28.26,535.99,168.61
+ORD-01109,2023-04-07,North,Agra,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,12,35.48,5,23.98,404.47,131.1
+ORD-00356,2023-04-08,North,Delhi,Distributor,Beverages,Juices,Hector Bev,Paper Boat Aamras,49,31.18,5,17.73,1451.43,626.1
+ORD-01142,2023-04-09,West,Pune,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,21,31.19,10,19.61,589.49,218.86
+ORD-00470,2023-04-12,North,Agra,Retail,Household,Paper Products,P&G,Bounty Paper Towels,2,180.46,5,112.48,342.87,129.16
+ORD-00715,2023-04-12,South,Hyderabad,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,1,37.77,10,22.63,33.99,13.63
+ORD-00956,2023-04-12,North,Delhi,Online,Food,Instant Food,ITC,Sunfeast Pasta,4,33.61,20,22.74,107.55,34.78
+ORD-00207,2023-04-14,North,Jaipur,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,18,19.8,5,11.75,338.58,137.66
+ORD-00232,2023-04-15,South,Chennai,Online,Household,Paper Products,J&J,Stayfree Pads 28s,1,195.24,0,110.88,195.24,84.36
+ORD-00456,2023-04-15,East,Patna,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,1,145.99,0,94.71,145.99,51.28
+ORD-00155,2023-04-16,North,Chandigarh,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,15,132.83,0,82.4,1992.45,756.45
+ORD-00564,2023-04-17,West,Ahmedabad,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,2,276.49,0,203.97,552.98,145.04
+ORD-00352,2023-04-18,North,Chandigarh,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,17,232.51,5,173.13,3755.04,958.99
+ORD-00714,2023-04-18,South,Chennai,Distributor,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,31,56.14,20,39.1,1392.27,422.59
+ORD-00943,2023-04-18,East,Guwahati,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,2,395.53,15,245.14,672.4,255.66
+ORD-00125,2023-04-19,South,Kochi,Retail,Food,Staples,Tata,Tata Salt 1kg,10,25.61,5,18.08,243.3,71.54
+ORD-00911,2023-04-19,East,Kolkata,Retail,Household,Paper Products,P&G,Bounty Paper Towels,9,185.68,5,119.91,1587.56,562.33
+ORD-00029,2023-04-20,South,Hyderabad,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,16,242.59,5,157.13,3687.37,1298.99
+ORD-00991,2023-04-20,North,Lucknow,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,15,104.81,20,65.02,1257.72,477.48
+ORD-00175,2023-04-21,West,Pune,Distributor,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,40,200.45,0,132.77,8018.0,2707.2
+ORD-01072,2023-04-21,North,Delhi,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,10,324.19,10,227.43,2917.71,870.84
+ORD-00518,2023-04-22,North,Jaipur,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,17,134.52,5,89.46,2172.5,727.72
+ORD-00146,2023-04-24,West,Nagpur,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,21,303.53,0,188.36,6374.13,2418.57
+ORD-00354,2023-04-24,West,Pune,Distributor,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,32,14.57,5,10.89,442.93,111.87
+ORD-00469,2023-04-24,North,Agra,Retail,Food,Snacks,PepsiCo,Kurkure Masala,4,15.56,5,10.07,59.13,20.86
+ORD-00490,2023-04-24,East,Guwahati,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,14,213.66,20,149.58,2392.99,717.7
+ORD-01176,2023-04-25,South,Hyderabad,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,8,200.76,5,114.32,1525.78,656.94
+ORD-01192,2023-04-25,South,Kochi,Online,Household,Home Care,Godrej,Hit Spray 400ml,9,120.98,10,68.83,979.94,422.42
+ORD-00686,2023-04-26,South,Chennai,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,8,134.35,20,89.03,859.84,290.05
+ORD-01105,2023-04-27,North,Jaipur,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,10,119.02,0,68.26,1190.2,507.6
+ORD-00056,2023-04-28,South,Hyderabad,Online,Food,Staples,MDH,MDH Mixed Masala,12,81.42,10,60.11,879.34,230.15
+ORD-00845,2023-04-29,East,Bhubaneswar,Distributor,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,11,147.16,20,105.87,1295.01,363.35
+ORD-00608,2023-04-30,North,Chandigarh,Retail,Household,Home Care,Dabur,Odonil Air Freshener,2,72.63,20,49.61,116.21,36.83
+ORD-00258,2023-05-01,South,Bangalore,Distributor,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,42,233.05,0,134.67,9788.1,4131.96
+ORD-00585,2023-05-01,North,Agra,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,4,127.09,5,90.15,482.94,140.37
+ORD-00731,2023-05-01,East,Patna,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,9,304.9,0,215.49,2744.1,804.69
+ORD-00500,2023-05-02,South,Hyderabad,Distributor,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,28,225.84,10,137.91,5691.17,2215.84
+ORD-00992,2023-05-02,North,Chandigarh,Retail,Beverages,Juices,ITC,B Natural Pomegranate,2,124.14,10,79.23,223.45,80.84
+ORD-00621,2023-05-03,East,Ranchi,Distributor,Food,Staples,ITC,Aashirvaad Atta 5kg,18,231.88,0,148.92,4173.84,1493.28
+ORD-00442,2023-05-05,East,Ranchi,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,14,29.48,20,20.78,330.18,97.44
+ORD-00459,2023-05-05,South,Kochi,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,17,368.57,0,251.81,6265.69,1984.92
+ORD-01020,2023-05-05,East,Guwahati,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,18,29.28,15,16.83,447.98,190.49
+ORD-01065,2023-05-05,North,Agra,Retail,Household,Home Care,Dabur,Odonil Air Freshener,8,72.71,5,44.77,552.6,212.34
+ORD-00954,2023-05-08,West,Surat,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,4,129.04,10,94.88,464.54,122.98
+ORD-00958,2023-05-08,East,Guwahati,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,9,113.1,20,68.26,814.32,322.85
+ORD-00464,2023-05-09,West,Pune,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,13,276.12,10,191.87,3230.6,985.73
+ORD-00952,2023-05-09,West,Nagpur,Online,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,6,307.53,20,206.1,1476.14,486.86
+ORD-00055,2023-05-10,West,Mumbai,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,23,30.8,0,20.68,708.4,232.76
+ORD-00696,2023-05-11,East,Bhubaneswar,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,15,80.41,0,45.96,1206.15,516.75
+ORD-01035,2023-05-11,East,Kolkata,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,7,30.12,0,21.51,210.84,60.27
+ORD-00305,2023-05-14,East,Bhubaneswar,Distributor,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,45,57.89,0,33.12,2605.05,1114.65
+ORD-00727,2023-05-14,West,Pune,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,19,227.76,20,160.75,3461.95,1018.55
+ORD-00776,2023-05-14,South,Bangalore,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,2,129.08,5,90.69,245.25,72.94
+ORD-01122,2023-05-15,North,Jaipur,Distributor,Food,Snacks,ITC,Bingo Mad Angles,23,20.27,0,11.54,466.21,200.79
+ORD-00372,2023-05-17,South,Kochi,Retail,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,7,238.3,20,140.64,1334.48,546.9
+ORD-00193,2023-05-18,West,Ahmedabad,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,6,235.32,5,130.09,1341.32,599.81
+ORD-00348,2023-05-18,East,Guwahati,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,4,39.98,5,23.68,151.92,61.94
+ORD-00590,2023-05-20,West,Pune,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,10,52.95,0,30.57,529.5,223.8
+ORD-00876,2023-05-20,West,Surat,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,16,252.91,0,174.64,4046.56,1252.32
+ORD-00814,2023-05-21,East,Guwahati,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,18,131.85,5,98.59,2254.63,568.75
+ORD-01048,2023-05-21,South,Hyderabad,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,2,35.79,0,26.68,71.58,18.22
+ORD-00985,2023-05-22,West,Mumbai,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,19,293.97,0,192.7,5585.43,1924.13
+ORD-00789,2023-05-23,South,Hyderabad,Distributor,Food,Staples,Tata,Tata Salt 1kg,29,24.6,10,16.9,642.06,200.97
+ORD-00228,2023-05-24,North,Agra,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,12,59.62,0,40.01,715.44,235.32
+ORD-00271,2023-05-24,North,Agra,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,9,216.11,5,146.72,1847.74,593.28
+ORD-01033,2023-05-24,North,Chandigarh,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,17,234.19,20,137.71,3184.98,1312.13
+ORD-00818,2023-05-25,South,Bangalore,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,10,28.73,15,16.74,244.21,101.92
+ORD-00925,2023-05-25,North,Lucknow,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,18,398.79,0,275.05,7178.22,2227.32
+ORD-01139,2023-05-25,East,Guwahati,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,9,388.02,0,237.28,3492.18,1356.66
+ORD-00245,2023-05-26,East,Patna,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,13,285.6,0,198.32,3712.8,1134.64
+ORD-00209,2023-05-27,South,Kochi,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,14,124.56,0,82.36,1743.84,590.8
+ORD-00938,2023-05-27,East,Ranchi,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,17,248.87,0,144.92,4230.79,1767.15
+ORD-00923,2023-05-28,West,Pune,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,14,36.55,0,25.46,511.7,155.26
+ORD-00107,2023-05-29,South,Coimbatore,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,8,38.53,10,25.73,277.42,92.16
+ORD-00610,2023-05-29,West,Ahmedabad,Online,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,21,64.83,5,44.3,1293.36,409.57
+ORD-00665,2023-05-29,East,Guwahati,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,40,209.77,0,153.86,8390.8,2236.4
+ORD-00376,2023-05-30,North,Chandigarh,Online,Food,Staples,Marico,Saffola Gold Oil 1L,8,172.84,20,120.73,1106.18,333.5
+ORD-00458,2023-05-30,North,Chandigarh,Retail,Food,Instant Food,ITC,Sunfeast Pasta,14,33.89,5,24.25,450.74,128.21
+ORD-00946,2023-05-30,South,Hyderabad,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,7,113.19,15,63.48,673.48,295.77
+ORD-01021,2023-05-30,North,Lucknow,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,7,30.72,20,19.82,172.03,61.04
+ORD-01006,2023-05-31,West,Pune,Retail,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,18,233.78,5,142.06,3997.64,1568.41
+ORD-00324,2023-06-01,North,Delhi,Retail,Food,Staples,MDH,MDH Mixed Masala,10,83.04,10,52.03,747.36,279.09
+ORD-01069,2023-06-01,West,Pune,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,59,384.83,5,254.34,21569.72,7313.96
+ORD-00525,2023-06-02,East,Kolkata,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,5,201.68,10,134.93,907.56,300.38
+ORD-00787,2023-06-02,West,Pune,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,18,130.21,20,90.43,1875.02,572.83
+ORD-00855,2023-06-02,West,Pune,Online,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,15,34.31,0,24.19,514.65,151.8
+ORD-00890,2023-06-02,South,Chennai,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,1,239.87,10,161.5,215.88,70.53
+ORD-00658,2023-06-03,South,Chennai,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,15,321.91,10,218.7,4345.79,1393.34
+ORD-00131,2023-06-04,North,Jaipur,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,2,80.04,0,47.99,160.08,64.1
+ORD-00713,2023-06-04,North,Delhi,Distributor,Household,Home Care,Godrej,Good Knight Refill,41,73.32,0,40.94,3006.12,1327.58
+ORD-00351,2023-06-06,South,Chennai,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,15,117.24,0,83.96,1758.6,499.2
+ORD-00970,2023-06-06,South,Hyderabad,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,5,33.73,0,20.36,168.65,66.85
+ORD-00740,2023-06-07,East,Guwahati,Retail,Food,Instant Food,ITC,Yippee Noodles,9,13.55,0,8.51,121.95,45.36
+ORD-00960,2023-06-07,East,Ranchi,Distributor,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,15,303.32,10,200.54,4094.82,1387.53
+ORD-00103,2023-06-08,West,Mumbai,Distributor,Household,Home Care,Godrej,Good Knight Refill,35,71.33,5,45.58,2371.72,856.19
+ORD-00418,2023-06-08,West,Nagpur,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,8,293.24,10,185.52,2111.33,775.58
+ORD-00277,2023-06-09,East,Guwahati,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,1,184.14,5,110.28,174.93,70.17
+ORD-00489,2023-06-09,North,Delhi,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,1,321.43,5,198.85,305.36,116.45
+ORD-00872,2023-06-09,South,Bangalore,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,22,56.14,5,35.57,1173.33,429.91
+ORD-00362,2023-06-10,West,Surat,Distributor,Food,Staples,Tata,Tata Salt 1kg,4,24.35,5,15.86,92.53,32.26
+ORD-01093,2023-06-10,West,Pune,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,9,29.74,20,21.95,214.13,56.09
+ORD-00190,2023-06-11,West,Surat,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,3,29.36,0,19.98,88.08,28.14
+ORD-00265,2023-06-11,West,Surat,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,7,415.29,5,301.04,2761.68,759.76
+ORD-00408,2023-06-11,East,Ranchi,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,44,34.7,10,19.87,1374.12,587.27
+ORD-00582,2023-06-11,North,Jaipur,Online,Food,Snacks,PepsiCo,Lay's Classic Salted,16,20.41,5,14.06,310.23,96.52
+ORD-01195,2023-06-11,South,Hyderabad,Distributor,Household,Paper Products,J&J,Stayfree Pads 28s,16,200.63,5,147.78,3049.58,803.32
+ORD-00963,2023-06-12,East,Bhubaneswar,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,1,253.22,0,170.57,253.22,82.65
+ORD-01025,2023-06-12,East,Ranchi,Distributor,Beverages,Juices,ITC,B Natural Pomegranate,11,123.63,0,84.21,1359.93,433.62
+ORD-01165,2023-06-12,West,Nagpur,Online,Beverages,Juices,ITC,B Natural Pomegranate,4,122.24,10,83.47,440.06,139.57
+ORD-00197,2023-06-13,West,Nagpur,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,28,81.11,5,54.58,2157.53,705.7
+ORD-00383,2023-06-13,West,Nagpur,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,13,238.82,10,148.58,2794.19,1055.81
+ORD-00510,2023-06-13,West,Nagpur,Online,Beverages,Juices,ITC,B Natural Pomegranate,7,129.64,0,93.83,907.48,250.67
+ORD-00901,2023-06-13,South,Coimbatore,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,11,190.3,5,131.62,1988.63,613.21
+ORD-00410,2023-06-14,South,Coimbatore,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,18,37.08,0,27.5,667.44,172.44
+ORD-00668,2023-06-14,West,Ahmedabad,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,37,114.03,15,79.52,3586.24,1085.34
+ORD-00140,2023-06-15,South,Coimbatore,Online,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,4,88.18,20,61.05,282.18,86.82
+ORD-01032,2023-06-15,West,Nagpur,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,16,28.57,0,15.9,457.12,202.72
+ORD-00931,2023-06-16,North,Delhi,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,9,231.19,0,139.6,2080.71,824.31
+ORD-00719,2023-06-18,West,Mumbai,Online,Food,Instant Food,HUL,Knorr Soup Mix,20,36.41,0,27.11,728.2,186.0
+ORD-00801,2023-06-18,East,Bhubaneswar,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,12,385.28,15,238.38,3929.86,1498.38
+ORD-00138,2023-06-19,West,Mumbai,Online,Beverages,Juices,ITC,B Natural Pomegranate,9,122.31,15,80.33,935.67,321.15
+ORD-00281,2023-06-20,East,Bhubaneswar,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,1,13.62,20,7.61,10.9,4.81
+ORD-00358,2023-06-20,North,Lucknow,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,21,19.83,15,13.6,353.97,111.21
+ORD-00899,2023-06-20,East,Bhubaneswar,Retail,Food,Instant Food,HUL,Knorr Soup Mix,15,35.84,10,24.62,483.84,151.47
+ORD-01091,2023-06-20,South,Chennai,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,27,220.87,0,125.47,5963.49,2575.8
+ORD-00235,2023-06-21,West,Ahmedabad,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,19,107.27,5,71.74,1936.22,641.32
+ORD-00462,2023-06-21,East,Ranchi,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,18,40.32,15,23.43,616.9,258.42
+ORD-00344,2023-06-22,South,Kochi,Retail,Food,Snacks,Parle,Parle-G Biscuits,14,9.93,10,6.31,125.12,45.61
+ORD-00745,2023-06-22,South,Coimbatore,Distributor,Household,Cleaning,HUL,Surf Excel Matic 2kg,46,391.88,5,291.72,17125.16,4376.99
+ORD-00830,2023-06-22,West,Mumbai,Online,Household,Paper Products,P&G,Bounty Paper Towels,7,182.78,10,106.98,1151.51,477.54
+ORD-01078,2023-06-22,North,Agra,Distributor,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,27,43.4,0,25.63,1171.8,479.79
+ORD-00339,2023-06-24,South,Hyderabad,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,6,255.63,20,189.01,1227.02,319.78
+ORD-00579,2023-06-24,North,Delhi,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,12,37.72,10,21.66,407.38,173.45
+ORD-00380,2023-06-27,North,Jaipur,Online,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,1,62.6,5,38.57,59.47,22.83
+ORD-00710,2023-06-27,South,Bangalore,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,19,176.47,5,98.72,3185.28,1403.39
+ORD-00294,2023-06-28,North,Jaipur,Distributor,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,9,40.33,0,22.28,362.97,162.45
+ORD-00423,2023-06-29,West,Surat,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,20,61.7,20,42.55,987.2,306.4
+ORD-00527,2023-06-29,North,Chandigarh,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,19,42.03,15,24.41,678.78,284.56
+ORD-00511,2023-07-03,North,Jaipur,Online,Household,Home Care,Godrej,Hit Spray 400ml,8,120.22,0,66.21,961.76,432.08
+ORD-00641,2023-07-03,West,Nagpur,Retail,Beverages,Juices,ITC,B Natural Pomegranate,21,126.54,0,89.02,2657.34,787.92
+ORD-01108,2023-07-03,South,Kochi,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,20,223.08,0,143.15,4461.6,1598.6
+ORD-00343,2023-07-04,North,Jaipur,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,8,114.06,5,80.1,866.86,258.1
+ORD-00908,2023-07-04,East,Kolkata,Retail,Beverages,Juices,ITC,B Natural Pomegranate,2,121.1,0,76.93,242.2,88.34
+ORD-00968,2023-07-04,East,Kolkata,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,39,52.47,15,35.15,1739.38,574.16
+ORD-00359,2023-07-05,West,Ahmedabad,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,18,33.65,10,18.82,545.13,240.25
+ORD-00916,2023-07-05,West,Pune,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,22,64.01,0,46.94,1408.22,375.54
+ORD-00893,2023-07-06,North,Delhi,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,16,54.85,0,32.2,877.6,362.4
+ORD-00832,2023-07-07,South,Hyderabad,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,6,110.51,0,67.26,663.06,259.5
+ORD-01059,2023-07-08,West,Nagpur,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,15,36.66,0,24.13,549.9,187.95
+ORD-01140,2023-07-09,South,Bangalore,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,1,31.04,10,20.04,27.94,9.9
+ORD-00550,2023-07-10,West,Nagpur,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,17,214.45,5,157.69,3463.37,916.67
+ORD-00831,2023-07-10,South,Bangalore,Retail,Food,Staples,MDH,MDH Mixed Masala,8,82.51,0,46.35,660.08,289.28
+ORD-01127,2023-07-10,East,Ranchi,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,14,19.44,10,11.01,244.94,106.22
+ORD-00702,2023-07-12,North,Lucknow,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,8,308.01,20,174.71,1971.26,853.12
+ORD-00019,2023-07-14,North,Delhi,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,4,318.94,0,179.28,1275.76,558.64
+ORD-00823,2023-07-14,North,Delhi,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,58,333.62,10,208.39,17414.96,6537.01
+ORD-00213,2023-07-15,North,Chandigarh,Retail,Food,Snacks,PepsiCo,Kurkure Masala,8,15.46,20,9.99,98.94,35.01
+ORD-01156,2023-07-16,East,Patna,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,6,217.23,15,152.53,1107.87,329.97
+ORD-00575,2023-07-17,North,Agra,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,21,121.72,15,90.44,2172.7,558.35
+ORD-00752,2023-07-17,West,Mumbai,Online,Food,Staples,Tata,Tata Salt 1kg,10,24.23,5,14.46,230.19,92.81
+ORD-01110,2023-07-17,East,Patna,Distributor,Household,Paper Products,P&G,Pampers Baby Wipes 72s,16,286.15,10,189.49,4120.56,1391.9
+ORD-00236,2023-07-20,West,Mumbai,Online,Food,Staples,Tata,Tata Salt 1kg,13,25.85,10,16.49,302.44,109.51
+ORD-00439,2023-07-20,South,Bangalore,Retail,Food,Snacks,ITC,Bingo Mad Angles,20,20.0,20,13.88,320.0,97.92
+ORD-00759,2023-07-21,South,Hyderabad,Online,Food,Snacks,ITC,Bingo Mad Angles,21,19.86,0,14.09,417.06,121.17
+ORD-00819,2023-07-22,South,Kochi,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,10,30.23,5,21.84,287.19,79.7
+ORD-00882,2023-07-22,North,Agra,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,6,124.96,0,87.96,749.76,222.0
+ORD-00972,2023-07-22,East,Guwahati,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,13,203.85,15,148.11,2252.54,615.93
+ORD-00978,2023-07-22,South,Chennai,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,33,109.13,0,63.76,3601.29,1497.21
+ORD-01150,2023-07-22,West,Surat,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,15,62.21,15,34.84,793.18,348.97
+ORD-00057,2023-07-23,North,Agra,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,22,36.23,0,25.6,797.06,233.86
+ORD-00638,2023-07-23,East,Bhubaneswar,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,8,413.52,15,290.69,2811.94,835.24
+ORD-00773,2023-07-23,South,Hyderabad,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,9,73.8,20,43.23,531.36,220.1
+ORD-00589,2023-07-24,West,Pune,Online,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,7,159.14,15,99.85,946.88,352.78
+ORD-00806,2023-07-26,South,Hyderabad,Distributor,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,25,39.69,0,28.34,992.25,283.75
+ORD-00432,2023-07-27,South,Coimbatore,Online,Food,Snacks,PepsiCo,Lay's Classic Salted,23,20.35,15,11.22,397.84,178.49
+ORD-00080,2023-07-28,East,Ranchi,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,5,307.89,5,188.47,1462.48,567.24
+ORD-01046,2023-07-30,West,Ahmedabad,Distributor,Beverages,Juices,Hector Bev,Paper Boat Aamras,24,31.32,20,22.67,601.34,166.08
+ORD-01051,2023-07-30,West,Pune,Retail,Food,Instant Food,ITC,Yippee Noodles,1,13.34,10,9.77,12.01,3.21
+ORD-00259,2023-07-31,South,Chennai,Retail,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,11,222.37,5,147.78,2323.77,779.47
+ORD-00795,2023-07-31,South,Bangalore,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,21,120.9,5,71.4,2411.95,987.52
+ORD-00292,2023-08-01,West,Ahmedabad,Retail,Food,Snacks,PepsiCo,Kurkure Masala,26,15.46,5,8.63,381.86,168.7
+ORD-00860,2023-08-01,North,Lucknow,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,10,29.84,10,16.65,268.56,118.71
+ORD-01034,2023-08-01,West,Nagpur,Online,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,3,41.7,10,27.68,112.59,37.85
+ORD-01101,2023-08-01,West,Nagpur,Online,Beverages,Juices,ITC,B Natural Pomegranate,25,129.23,20,90.73,2584.6,770.0
+ORD-01158,2023-08-01,North,Jaipur,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,5,323.17,10,192.05,1454.27,590.04
+ORD-00460,2023-08-02,West,Surat,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,23,293.75,0,192.17,6756.25,2336.34
+ORD-01085,2023-08-02,South,Chennai,Retail,Personal Care,Oral Care,P&G,Oral-B Toothbrush,14,40.52,5,26.21,538.92,190.32
+ORD-00853,2023-08-03,South,Bangalore,Retail,Food,Staples,MDH,MDH Mixed Masala,15,76.82,0,56.85,1152.3,299.55
+ORD-01103,2023-08-03,West,Nagpur,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,23,35.73,20,25.79,657.43,182.9
+ORD-00547,2023-08-05,South,Kochi,Online,Household,Home Care,3M,Scotch Brite Scrub,6,33.79,0,18.66,202.74,90.78
+ORD-00771,2023-08-07,South,Kochi,Retail,Personal Care,Oral Care,P&G,Oral-B Toothbrush,1,38.82,0,24.17,38.82,14.65
+ORD-00136,2023-08-08,East,Guwahati,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,17,39.18,0,27.59,666.06,197.03
+ORD-00188,2023-08-08,South,Coimbatore,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,9,60.69,5,34.0,518.9,228.2
+ORD-00953,2023-08-10,East,Bhubaneswar,Distributor,Food,Staples,Tata,Tata Salt 1kg,34,23.79,5,16.98,768.42,219.96
+ORD-00977,2023-08-11,North,Agra,Online,Food,Instant Food,ITC,Sunfeast Pasta,13,35.64,10,25.4,416.99,119.81
+ORD-00384,2023-08-12,West,Nagpur,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,3,49.73,5,34.14,141.73,44.43
+ORD-00010,2023-08-13,South,Coimbatore,Retail,Food,Snacks,PepsiCo,Kurkure Masala,24,15.19,10,8.55,328.1,143.42
+ORD-00198,2023-08-13,South,Kochi,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,8,135.37,20,95.08,866.37,257.86
+ORD-00255,2023-08-14,East,Kolkata,Retail,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,18,85.56,15,55.8,1309.07,455.33
+ORD-00392,2023-08-14,South,Kochi,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,1,73.49,10,48.56,66.14,22.44
+ORD-00996,2023-08-14,East,Guwahati,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,1,30.62,5,17.42,29.09,12.54
+ORD-00101,2023-08-15,North,Jaipur,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,3,38.47,0,23.5,115.41,44.91
+ORD-00217,2023-08-15,South,Chennai,Online,Household,Home Care,Godrej,Hit Spray 400ml,15,121.2,5,80.47,1727.1,580.4
+ORD-00142,2023-08-16,West,Ahmedabad,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,33,165.03,5,123.59,5173.69,1299.14
+ORD-00295,2023-08-16,South,Bangalore,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,6,80.66,5,44.71,459.76,204.91
+ORD-00422,2023-08-16,East,Kolkata,Retail,Household,Home Care,Henkel,Pril Dish Liquid 750ml,20,116.8,5,65.58,2219.2,973.18
+ORD-00504,2023-08-16,South,Bangalore,Online,Household,Paper Products,P&G,Bounty Paper Towels,9,183.38,15,116.54,1402.86,511.33
+ORD-00205,2023-08-17,North,Delhi,Distributor,Household,Paper Products,J&J,Stayfree Pads 28s,18,193.52,10,116.02,3135.02,1255.5
+ORD-00536,2023-08-18,South,Coimbatore,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,13,295.79,10,189.5,3460.74,1243.59
+ORD-00676,2023-08-18,South,Bangalore,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,16,316.23,10,211.88,4553.71,1502.64
+ORD-00869,2023-08-20,East,Kolkata,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,6,123.39,0,80.86,740.34,255.18
+ORD-00874,2023-08-23,East,Kolkata,Distributor,Household,Home Care,Godrej,Good Knight Refill,48,70.94,0,42.42,3405.12,1368.96
+ORD-00592,2023-08-24,North,Jaipur,Distributor,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,22,119.68,15,66.17,2238.02,1000.64
+ORD-00065,2023-08-25,North,Lucknow,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,24,38.91,5,29.0,887.15,225.95
+ORD-00502,2023-08-25,South,Bangalore,Retail,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,14,81.89,15,48.05,974.49,402.7
+ORD-00191,2023-08-26,North,Lucknow,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,12,43.21,0,31.34,518.52,142.44
+ORD-00605,2023-08-26,East,Guwahati,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,18,132.16,20,84.46,1903.1,686.88
+ORD-01029,2023-08-26,South,Chennai,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,6,297.42,10,167.26,1606.07,702.86
+ORD-01113,2023-08-26,South,Chennai,Distributor,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,25,37.91,0,21.44,947.75,411.75
+ORD-00073,2023-08-28,East,Ranchi,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,9,120.53,0,86.22,1084.77,308.79
+ORD-00043,2023-08-29,East,Bhubaneswar,Distributor,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,41,38.98,15,28.06,1358.45,380.56
+ORD-01164,2023-08-29,West,Nagpur,Online,Food,Snacks,ITC,Bingo Mad Angles,25,19.44,0,11.82,486.0,190.5
+ORD-00104,2023-08-30,East,Kolkata,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,13,62.14,5,46.21,767.43,196.74
+ORD-00725,2023-08-30,South,Hyderabad,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,4,290.57,5,178.87,1104.17,424.46
+ORD-00742,2023-08-31,West,Nagpur,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,23,105.17,15,66.41,2056.07,757.76
+ORD-00018,2023-09-01,East,Guwahati,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,15,181.37,5,129.04,2584.52,745.7
+ORD-00174,2023-09-04,South,Coimbatore,Online,Food,Staples,Marico,Saffola Gold Oil 1L,11,181.76,15,119.48,1699.46,582.32
+ORD-00477,2023-09-04,South,Kochi,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,1,318.32,10,221.32,286.49,87.3
+ORD-00632,2023-09-05,North,Delhi,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,13,35.76,5,26.12,441.64,119.05
+ORD-00841,2023-09-07,South,Bangalore,Retail,Food,Snacks,ITC,Bingo Mad Angles,6,20.99,0,15.44,125.94,33.3
+ORD-00912,2023-09-07,North,Agra,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,4,19.21,5,12.53,73.0,25.38
+ORD-01136,2023-09-07,East,Patna,Retail,Household,Paper Products,P&G,Bounty Paper Towels,16,176.4,5,100.83,2681.28,1148.66
+ORD-01003,2023-09-08,West,Ahmedabad,Online,Food,Snacks,ITC,Bingo Mad Angles,22,20.28,5,14.8,423.85,114.53
+ORD-01045,2023-09-08,East,Bhubaneswar,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,8,152.35,0,112.38,1218.8,319.76
+ORD-01047,2023-09-08,East,Patna,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,8,52.0,15,29.42,353.6,153.54
+ORD-00218,2023-09-09,West,Nagpur,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,18,334.93,15,195.48,5124.43,2133.59
+ORD-00717,2023-09-09,South,Coimbatore,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,17,41.64,10,30.83,637.09,165.39
+ORD-00965,2023-09-09,West,Ahmedabad,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,5,197.49,0,126.75,987.45,353.7
+ORD-01083,2023-09-09,South,Coimbatore,Online,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,18,302.72,0,215.77,5448.96,1565.1
+ORD-01128,2023-09-10,East,Bhubaneswar,Distributor,Beverages,Juices,Dabur,Real Orange Juice 1L,11,118.55,5,71.82,1238.85,488.33
+ORD-00047,2023-09-11,East,Ranchi,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,7,33.52,5,20.26,222.91,88.18
+ORD-00448,2023-09-11,East,Guwahati,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,10,295.39,10,213.52,2658.51,736.83
+ORD-00034,2023-09-12,East,Bhubaneswar,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,12,258.96,5,184.72,2952.14,846.34
+ORD-00272,2023-09-12,East,Kolkata,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,47,222.35,5,139.71,9927.93,3689.88
+ORD-00361,2023-09-12,West,Ahmedabad,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,1,124.7,0,84.63,124.7,40.07
+ORD-00474,2023-09-12,South,Coimbatore,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,17,153.99,10,106.33,2356.05,729.2
+ORD-00678,2023-09-12,East,Ranchi,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,12,378.82,10,260.39,4091.26,1279.04
+ORD-00261,2023-09-13,South,Hyderabad,Distributor,Household,Home Care,Godrej,Hit Spray 400ml,47,125.97,5,79.72,5624.56,2065.06
+ORD-00465,2023-09-14,North,Jaipur,Retail,Personal Care,Oral Care,P&G,Oral-B Toothbrush,21,38.76,0,24.01,813.96,309.75
+ORD-00570,2023-09-14,West,Mumbai,Distributor,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,22,229.52,10,133.2,4544.5,1907.14
+ORD-00883,2023-09-14,South,Kochi,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,10,332.55,20,190.13,2660.4,1139.36
+ORD-01030,2023-09-14,North,Delhi,Distributor,Food,Staples,Tata,Tata Salt 1kg,14,25.27,0,15.52,353.78,136.5
+ORD-01117,2023-09-14,North,Agra,Distributor,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,60,62.2,15,42.55,3172.2,1002.15
+ORD-00461,2023-09-17,West,Ahmedabad,Online,Food,Instant Food,HUL,Knorr Soup Mix,17,36.66,5,22.54,592.06,228.04
+ORD-00512,2023-09-17,North,Jaipur,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,9,151.62,15,89.97,1159.89,471.62
+ORD-00566,2023-09-17,East,Guwahati,Retail,Food,Instant Food,ITC,Sunfeast Pasta,13,36.48,5,25.11,450.53,140.42
+ORD-00866,2023-09-18,West,Pune,Retail,Food,Instant Food,ITC,Yippee Noodles,15,14.69,5,9.74,209.33,70.54
+ORD-00122,2023-09-19,East,Patna,Online,Household,Paper Products,P&G,Bounty Paper Towels,17,174.16,10,120.3,2664.65,824.06
+ORD-00825,2023-09-19,East,Ranchi,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,47,81.21,10,48.67,3435.18,1376.44
+ORD-00685,2023-09-24,South,Kochi,Retail,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,18,162.63,20,104.34,2341.87,839.38
+ORD-00037,2023-09-25,South,Coimbatore,Distributor,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,54,60.58,10,42.85,2944.19,861.68
+ORD-00290,2023-09-25,East,Guwahati,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,12,312.7,0,180.5,3752.4,1586.4
+ORD-00360,2023-09-25,East,Kolkata,Distributor,Beverages,Hot Beverages,HUL,Red Label Tea 500g,27,250.48,0,170.91,6762.96,2148.39
+ORD-00100,2023-09-26,West,Ahmedabad,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,13,121.43,20,89.01,1262.87,337.17
+ORD-00430,2023-09-27,South,Hyderabad,Online,Personal Care,Skincare,HUL,Lakme CC Cream,12,229.49,15,142.45,2340.8,887.81
+ORD-00728,2023-09-28,West,Surat,Distributor,Household,Paper Products,P&G,Bounty Paper Towels,41,185.83,0,106.93,7619.03,3234.9
+ORD-01130,2023-09-28,North,Jaipur,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,2,129.35,0,95.71,258.7,67.28
+ORD-00568,2023-09-29,South,Kochi,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,4,280.67,15,162.44,954.28,401.98
+ORD-00223,2023-10-01,West,Mumbai,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,13,112.05,5,76.96,1383.82,433.36
+ORD-00601,2023-10-01,West,Ahmedabad,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,5,319.56,20,205.81,1278.24,455.0
+ORD-00493,2023-10-05,East,Kolkata,Online,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,11,165.14,0,106.83,1816.54,641.41
+ORD-01040,2023-10-05,North,Delhi,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,10,248.29,5,137.62,2358.76,1051.36
+ORD-01185,2023-10-05,North,Delhi,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,10,36.04,0,21.47,360.4,145.7
+ORD-00280,2023-10-06,North,Chandigarh,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,21,180.19,0,130.07,3783.99,1052.52
+ORD-00067,2023-10-08,North,Delhi,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,25,278.48,0,169.0,6962.0,2737.0
+ORD-00266,2023-10-08,North,Chandigarh,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,10,71.64,5,45.55,680.58,247.86
+ORD-00330,2023-10-08,East,Guwahati,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,21,13.64,15,8.72,243.47,87.82
+ORD-00981,2023-10-09,East,Patna,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,16,124.11,5,80.51,1886.47,662.72
+ORD-01058,2023-10-10,East,Guwahati,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,4,30.47,5,20.75,115.79,36.94
+ORD-00426,2023-10-11,South,Coimbatore,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,34,109.3,0,71.18,3716.2,1296.08
+ORD-00620,2023-10-11,West,Mumbai,Retail,Personal Care,Oral Care,P&G,Oral-B Toothbrush,22,40.26,5,29.99,841.43,214.64
+ORD-00613,2023-10-12,South,Chennai,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,8,157.14,10,101.84,1131.41,398.16
+ORD-00865,2023-10-12,South,Coimbatore,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,16,324.79,0,208.26,5196.64,1864.48
+ORD-00810,2023-10-13,East,Kolkata,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,4,30.8,15,21.33,104.72,32.2
+ORD-00299,2023-10-14,West,Pune,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,16,185.31,10,119.7,2668.46,944.78
+ORD-00748,2023-10-14,West,Pune,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,12,65.88,15,39.47,671.98,269.38
+ORD-00905,2023-10-14,South,Hyderabad,Distributor,Food,Instant Food,ITC,Sunfeast Pasta,51,36.56,5,24.75,1771.33,572.19
+ORD-00939,2023-10-14,East,Patna,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,9,282.98,15,198.83,2164.8,643.75
+ORD-00301,2023-10-15,North,Jaipur,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,11,38.99,5,25.61,407.45,139.82
+ORD-00683,2023-10-15,East,Guwahati,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,6,65.11,10,39.92,351.59,136.03
+ORD-00625,2023-10-16,East,Guwahati,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,7,36.69,5,26.01,243.99,71.02
+ORD-00747,2023-10-16,North,Lucknow,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,6,247.38,0,171.93,1484.28,452.7
+ORD-00677,2023-10-17,South,Kochi,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,25,36.67,5,23.48,870.91,313.26
+ORD-00933,2023-10-17,West,Nagpur,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,15,303.74,0,191.8,4556.1,1679.1
+ORD-00264,2023-10-18,East,Ranchi,Retail,Household,Home Care,Godrej,Good Knight Refill,1,66.82,15,38.41,56.8,24.15
+ORD-00478,2023-10-19,North,Agra,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,14,57.66,5,31.96,766.88,341.81
+ORD-00607,2023-10-19,West,Pune,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,6,176.13,0,102.55,1056.78,441.48
+ORD-00692,2023-10-19,South,Chennai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,15,301.71,0,206.1,4525.65,1434.15
+ORD-00095,2023-10-21,South,Coimbatore,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,51,313.75,0,178.66,16001.25,6889.59
+ORD-00531,2023-10-21,East,Ranchi,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,9,146.59,0,83.98,1319.31,563.49
+ORD-00253,2023-10-23,South,Bangalore,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,20,155.48,0,89.76,3109.6,1314.4
+ORD-01077,2023-10-23,East,Ranchi,Distributor,Beverages,Hot Beverages,HUL,Red Label Tea 500g,38,241.03,5,173.0,8701.18,2455.88
+ORD-01022,2023-10-24,East,Kolkata,Distributor,Household,Home Care,Dabur,Odonil Air Freshener,32,74.18,0,46.98,2373.76,870.4
+ORD-01036,2023-10-24,East,Guwahati,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,36,47.87,5,35.25,1637.15,431.6
+ORD-00520,2023-10-25,South,Chennai,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,25,153.56,5,115.14,3647.05,912.47
+ORD-01000,2023-10-25,South,Coimbatore,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,18,39.22,10,25.42,635.36,223.56
+ORD-00082,2023-10-26,East,Guwahati,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,14,165.85,10,121.8,2089.71,555.03
+ORD-00240,2023-10-26,North,Jaipur,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,18,243.55,0,172.39,4383.9,1280.88
+ORD-01098,2023-10-26,West,Mumbai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,23,289.52,20,173.4,5327.17,2136.61
+ORD-00308,2023-10-29,South,Bangalore,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,25,145.23,10,86.29,3267.67,1326.15
+ORD-00545,2023-10-29,North,Chandigarh,Distributor,Food,Snacks,Parle,Parle-G Biscuits,10,10.32,10,7.45,92.88,25.83
+ORD-01007,2023-10-29,North,Jaipur,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,1,76.43,5,48.61,72.61,26.43
+ORD-01106,2023-10-29,East,Ranchi,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,7,72.31,20,51.38,404.94,117.21
+ORD-00023,2023-10-31,South,Chennai,Retail,Food,Instant Food,ITC,Yippee Noodles,21,13.38,15,9.82,238.83,63.55
+ORD-00355,2023-10-31,East,Guwahati,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,15,34.51,10,24.08,465.88,140.81
+ORD-00949,2023-11-01,South,Bangalore,Online,Household,Home Care,3M,Scotch Brite Scrub,19,35.12,0,21.81,667.28,252.89
+ORD-00515,2023-11-02,East,Kolkata,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,7,406.88,20,302.42,2278.53,584.98
+ORD-00269,2023-11-03,South,Kochi,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,28,296.62,0,201.7,8305.36,2657.76
+ORD-00574,2023-11-03,West,Mumbai,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,10,332.33,15,192.08,2824.8,1192.12
+ORD-00651,2023-11-03,East,Guwahati,Retail,Food,Instant Food,HUL,Knorr Soup Mix,12,34.26,0,25.67,411.12,103.08
+ORD-00786,2023-11-03,East,Patna,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,37,117.96,0,80.31,4364.52,1393.05
+ORD-00926,2023-11-03,West,Surat,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,3,146.8,0,106.61,440.4,120.57
+ORD-00162,2023-11-04,South,Bangalore,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,22,39.11,5,21.72,817.4,363.45
+ORD-00041,2023-11-05,West,Nagpur,Distributor,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,46,287.97,10,183.83,11921.96,4311.4
+ORD-00897,2023-11-05,West,Pune,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,13,36.83,20,26.82,383.03,104.1
+ORD-00644,2023-11-07,South,Kochi,Retail,Personal Care,Oral Care,P&G,Oral-B Toothbrush,26,39.95,0,27.37,1038.7,327.08
+ORD-00701,2023-11-07,East,Guwahati,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,2,14.27,0,9.83,28.54,8.88
+ORD-01148,2023-11-07,West,Ahmedabad,Retail,Food,Instant Food,ITC,Sunfeast Pasta,17,35.01,15,25.17,505.89,142.19
+ORD-00166,2023-11-08,South,Bangalore,Online,Beverages,Juices,ITC,B Natural Pomegranate,12,129.94,0,76.57,1559.28,640.44
+ORD-00606,2023-11-08,South,Hyderabad,Online,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,2,83.91,5,48.64,159.43,67.01
+ORD-00399,2023-11-09,West,Nagpur,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,13,239.0,5,166.51,2951.65,895.25
+ORD-00488,2023-11-09,South,Hyderabad,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,9,208.75,5,143.43,1784.81,558.49
+ORD-00775,2023-11-09,West,Pune,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,4,78.31,10,44.93,281.92,120.17
+ORD-00870,2023-11-10,West,Mumbai,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,9,65.7,0,40.31,591.3,228.51
+ORD-01135,2023-11-10,South,Kochi,Retail,Food,Staples,MDH,MDH Mixed Masala,18,79.65,10,51.35,1290.33,458.46
+ORD-00526,2023-11-12,East,Kolkata,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,8,227.05,5,148.72,1725.58,595.31
+ORD-00139,2023-11-13,West,Pune,Online,Household,Home Care,Dabur,Odonil Air Freshener,26,77.09,20,48.85,1603.47,587.39
+ORD-00553,2023-11-16,North,Chandigarh,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,28,180.23,15,125.58,4289.47,1300.67
+ORD-00636,2023-11-16,West,Pune,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,18,300.35,15,175.96,4595.36,1903.17
+ORD-00989,2023-11-16,West,Pune,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,45,15.63,10,11.31,633.01,174.96
+ORD-00113,2023-11-17,West,Ahmedabad,Retail,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,4,81.32,0,51.75,325.28,118.28
+ORD-00173,2023-11-17,South,Bangalore,Retail,Household,Home Care,Dabur,Odonil Air Freshener,18,74.98,0,48.82,1349.64,470.88
+ORD-00250,2023-11-17,West,Nagpur,Online,Food,Staples,Tata,Tata Salt 1kg,15,25.86,0,18.97,387.9,103.35
+ORD-00654,2023-11-17,South,Kochi,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,24,188.77,0,136.39,4530.48,1257.12
+ORD-00026,2023-11-18,South,Hyderabad,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,1,219.01,0,140.53,219.01,78.48
+ORD-00183,2023-11-18,West,Pune,Online,Beverages,Juices,ITC,B Natural Pomegranate,3,128.44,15,88.77,327.52,101.16
+ORD-00739,2023-11-21,West,Ahmedabad,Online,Food,Instant Food,HUL,Knorr Soup Mix,13,34.25,0,24.1,445.25,131.95
+ORD-00783,2023-11-21,East,Guwahati,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,3,111.6,10,67.95,301.32,117.85
+ORD-00962,2023-11-22,South,Kochi,Online,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,12,222.89,10,159.92,2407.21,680.08
+ORD-00171,2023-11-23,East,Guwahati,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,18,220.94,5,126.93,3778.07,1607.57
+ORD-00179,2023-11-23,South,Kochi,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,49,65.05,20,42.15,2549.96,897.68
+ORD-01088,2023-11-23,North,Chandigarh,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,1,35.35,5,21.5,33.58,13.16
+ORD-00048,2023-11-24,North,Lucknow,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,20,214.33,0,135.35,4286.6,1579.6
+ORD-00672,2023-11-24,West,Surat,Distributor,Beverages,Juices,PepsiCo,Tropicana Apple 1L,29,132.44,10,78.1,3456.68,1418.27
+ORD-00741,2023-11-24,South,Kochi,Distributor,Personal Care,Haircare,P&G,Head & Shoulders 400ml,69,305.66,5,204.61,20036.01,6623.83
+ORD-00385,2023-11-25,West,Mumbai,Online,Personal Care,Skincare,HUL,Lakme CC Cream,26,227.09,10,161.36,5313.91,1538.08
+ORD-00085,2023-11-26,South,Bangalore,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,18,117.82,15,73.9,1802.65,671.98
+ORD-00749,2023-11-26,East,Bhubaneswar,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,24,197.86,0,127.68,4748.64,1684.32
+ORD-00983,2023-11-27,West,Pune,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,1,257.9,20,190.03,206.32,54.3
+ORD-01011,2023-11-27,South,Bangalore,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,14,205.82,0,136.53,2881.48,970.06
+ORD-00405,2023-11-28,North,Agra,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,19,65.51,0,44.59,1244.69,397.48
+ORD-00509,2023-11-28,South,Chennai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,24,277.97,10,186.91,6004.15,1966.9
+ORD-01097,2023-11-28,West,Nagpur,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,29,310.49,5,200.04,8554.0,3042.9
+ORD-00119,2023-11-29,North,Delhi,Online,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,23,13.68,10,9.18,283.18,93.15
+ORD-00690,2023-11-29,South,Bangalore,Distributor,Personal Care,Haircare,P&G,Head & Shoulders 400ml,55,327.8,20,205.29,14423.2,5390.44
+ORD-00053,2023-12-01,East,Guwahati,Retail,Household,Home Care,Godrej,Good Knight Refill,2,69.79,20,52.34,111.66,27.92
+ORD-00808,2023-12-01,East,Ranchi,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,10,302.73,0,179.45,3027.3,1232.8
+ORD-00842,2023-12-01,West,Ahmedabad,Online,Personal Care,Oral Care,P&G,Oral-B Toothbrush,8,41.81,0,30.71,334.48,88.8
+ORD-00979,2023-12-01,West,Pune,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,16,230.74,15,132.96,3138.06,1329.81
+ORD-00293,2023-12-02,South,Chennai,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,13,124.14,5,88.64,1533.13,438.42
+ORD-00397,2023-12-03,East,Ranchi,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,10,309.4,10,218.79,2784.6,815.49
+ORD-00770,2023-12-03,South,Chennai,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,11,239.66,5,154.18,2504.45,893.27
+ORD-00498,2023-12-04,West,Nagpur,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,8,183.31,5,112.15,1393.16,540.82
+ORD-00571,2023-12-04,West,Nagpur,Online,Household,Home Care,3M,Scotch Brite Scrub,28,34.66,0,20.63,970.48,392.84
+ORD-00396,2023-12-05,East,Bhubaneswar,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,13,35.42,5,22.92,437.44,154.38
+ORD-00326,2023-12-06,South,Chennai,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,14,314.81,5,190.8,4186.97,1649.33
+ORD-00816,2023-12-06,East,Bhubaneswar,Retail,Food,Instant Food,HUL,Knorr Soup Mix,25,36.06,5,26.13,856.42,235.84
+ORD-01017,2023-12-06,North,Delhi,Retail,Food,Instant Food,HUL,Knorr Soup Mix,24,35.06,20,20.24,673.15,284.54
+ORD-00214,2023-12-07,East,Kolkata,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,10,225.43,15,155.35,1916.16,595.68
+ORD-00669,2023-12-07,West,Mumbai,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,77,78.81,20,48.5,4854.7,1867.1
+ORD-00915,2023-12-08,North,Chandigarh,Distributor,Food,Snacks,Parle,Parle-G Biscuits,52,9.65,10,5.95,451.62,173.16
+ORD-00482,2023-12-09,East,Guwahati,Retail,Food,Snacks,Parle,Parle-G Biscuits,2,10.43,10,6.37,18.77,7.31
+ORD-00600,2023-12-09,South,Coimbatore,Online,Household,Paper Products,J&J,Stayfree Pads 28s,11,202.24,5,124.19,2113.41,815.62
+ORD-00760,2023-12-09,East,Bhubaneswar,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,10,123.86,20,91.5,990.88,258.88
+ORD-00340,2023-12-10,North,Lucknow,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,23,207.31,5,149.31,4529.72,1267.3
+ORD-00004,2023-12-11,North,Delhi,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,23,126.94,0,83.43,2919.62,1000.73
+ORD-00336,2023-12-11,East,Patna,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,61,62.97,20,37.66,3072.94,1235.13
+ORD-01052,2023-12-11,East,Ranchi,Retail,Food,Staples,MDH,MDH Mixed Masala,2,79.47,10,56.54,143.05,41.27
+ORD-00194,2023-12-12,East,Ranchi,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,17,31.07,10,20.29,475.37,164.93
+ORD-00835,2023-12-12,West,Ahmedabad,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,20,302.79,10,203.52,5450.22,1786.86
+ORD-00523,2023-12-13,West,Surat,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,17,131.65,20,84.58,1790.44,640.15
+ORD-00020,2023-12-14,North,Lucknow,Online,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,12,159.78,15,115.82,1629.76,448.39
+ORD-00012,2023-12-15,North,Chandigarh,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,26,115.19,0,84.38,2994.94,801.06
+ORD-00528,2023-12-15,West,Nagpur,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,8,61.93,20,36.6,396.35,162.11
+ORD-00573,2023-12-15,North,Jaipur,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,20,72.57,0,49.5,1451.4,461.4
+ORD-00769,2023-12-16,South,Kochi,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,29,300.21,10,183.11,7835.48,3056.31
+ORD-00185,2023-12-17,East,Patna,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,12,35.2,5,24.79,401.28,118.67
+ORD-00357,2023-12-17,South,Chennai,Retail,Household,Home Care,3M,Scotch Brite Scrub,20,35.66,15,24.24,606.22,194.14
+ORD-00457,2023-12-17,West,Ahmedabad,Retail,Household,Home Care,3M,Scotch Brite Scrub,17,35.69,0,20.2,606.73,263.33
+ORD-00268,2023-12-18,North,Jaipur,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,6,395.32,0,242.2,2371.92,918.72
+ORD-00437,2023-12-18,East,Bhubaneswar,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,11,29.6,10,18.95,293.04,105.44
+ORD-00165,2023-12-19,South,Coimbatore,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,5,42.01,0,27.46,210.05,72.75
+ORD-00394,2023-12-19,South,Kochi,Distributor,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,19,36.94,5,21.16,666.77,284.83
+ORD-00609,2023-12-19,South,Hyderabad,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,19,240.54,0,177.09,4570.26,1205.55
+ORD-00887,2023-12-19,North,Lucknow,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,24,133.09,10,80.9,2874.74,1127.3
+ORD-01141,2023-12-19,North,Jaipur,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,23,218.67,10,151.15,4526.47,1397.66
+ORD-00877,2023-12-20,South,Coimbatore,Retail,Food,Instant Food,ITC,Sunfeast Pasta,11,36.63,20,21.43,322.34,133.76
+ORD-01162,2023-12-20,North,Lucknow,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,23,215.27,15,119.67,4208.53,1868.98
+ORD-00206,2023-12-21,South,Hyderabad,Online,Food,Snacks,ITC,Bingo Mad Angles,11,20.23,0,11.96,222.53,90.97
+ORD-00058,2023-12-22,West,Ahmedabad,Online,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,22,87.74,0,65.12,1930.28,497.64
+ORD-00279,2023-12-22,East,Bhubaneswar,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,13,82.17,0,58.46,1068.21,308.23
+ORD-00435,2023-12-22,West,Pune,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,1,119.52,0,81.85,119.52,37.67
+ORD-00054,2023-12-25,South,Chennai,Retail,Food,Snacks,PepsiCo,Kurkure Masala,29,14.55,0,8.45,421.95,176.9
+ORD-01001,2023-12-26,East,Guwahati,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,21,107.81,10,76.0,2037.61,601.21
+ORD-01126,2023-12-26,North,Chandigarh,Retail,Food,Instant Food,ITC,Sunfeast Pasta,9,33.56,0,23.35,302.04,91.89
+ORD-00219,2023-12-27,South,Bangalore,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,24,125.88,0,70.09,3021.12,1338.96
+ORD-00374,2023-12-27,West,Nagpur,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,1,190.83,10,124.91,171.75,59.33
+ORD-00476,2023-12-27,East,Ranchi,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,59,328.45,10,201.89,17440.69,6720.34
+ORD-00782,2023-12-27,South,Coimbatore,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,17,318.96,10,226.75,4880.09,1410.81
+ORD-01026,2023-12-27,East,Guwahati,Distributor,Beverages,Juices,Hector Bev,Paper Boat Aamras,52,31.27,0,20.22,1626.04,574.6
+ORD-01010,2023-12-30,South,Kochi,Retail,Food,Staples,Tata,Tata Salt 1kg,27,25.24,0,16.08,681.48,247.32
+ORD-00836,2023-12-31,East,Kolkata,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,21,200.04,0,121.2,4200.84,1655.64
+ORD-00809,2024-01-01,East,Bhubaneswar,Online,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,2,82.56,5,56.27,156.86,49.95
+ORD-00353,2024-01-02,West,Ahmedabad,Online,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,1,162.2,0,111.0,162.2,51.2
+ORD-00975,2024-01-02,South,Chennai,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,1,298.11,0,182.96,298.11,115.15
+ORD-00242,2024-01-04,North,Delhi,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,10,209.97,10,156.04,1889.73,485.37
+ORD-00838,2024-01-04,North,Chandigarh,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,11,287.1,0,182.48,3158.1,1150.82
+ORD-00635,2024-01-05,East,Ranchi,Distributor,Food,Staples,Marico,Saffola Gold Oil 1L,22,173.08,5,115.98,3617.37,1193.39
+ORD-00895,2024-01-06,East,Bhubaneswar,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,3,278.03,0,187.92,834.09,270.33
+ORD-01066,2024-01-06,South,Kochi,Online,Food,Instant Food,HUL,Knorr Soup Mix,10,34.81,10,19.7,313.29,135.99
+ORD-00176,2024-01-07,East,Kolkata,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,3,299.43,0,223.08,898.29,229.05
+ORD-00627,2024-01-07,South,Kochi,Distributor,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,13,52.41,0,30.17,681.33,289.12
+ORD-00402,2024-01-08,North,Lucknow,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,34,308.33,0,228.08,10483.22,2728.5
+ORD-01149,2024-01-09,North,Lucknow,Distributor,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,43,144.76,10,96.7,5602.21,1859.92
+ORD-00406,2024-01-10,North,Agra,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,14,285.73,10,202.45,3600.2,1049.33
+ORD-00599,2024-01-10,West,Nagpur,Online,Personal Care,Skincare,HUL,Lakme CC Cream,6,224.51,20,129.7,1077.65,455.09
+ORD-00159,2024-01-11,West,Ahmedabad,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,16,40.94,15,25.69,556.78,207.4
+ORD-00878,2024-01-11,South,Coimbatore,Online,Food,Staples,Marico,Saffola Gold Oil 1L,3,177.82,10,109.82,480.11,183.6
+ORD-01124,2024-01-11,North,Jaipur,Retail,Food,Snacks,PepsiCo,Kurkure Masala,4,15.49,20,10.78,49.57,15.07
+ORD-00116,2024-01-12,North,Chandigarh,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,1,197.21,20,132.49,157.77,51.78
+ORD-00153,2024-01-12,West,Surat,Retail,Household,Home Care,Godrej,Hit Spray 400ml,11,124.95,15,91.82,1168.28,309.77
+ORD-00693,2024-01-12,South,Kochi,Retail,Household,Home Care,Dabur,Odonil Air Freshener,2,75.47,10,52.93,135.85,40.57
+ORD-00064,2024-01-13,West,Nagpur,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,8,191.7,15,117.19,1303.56,506.67
+ORD-00694,2024-01-13,South,Kochi,Retail,Food,Snacks,Parle,Parle-G Biscuits,7,9.84,15,6.69,58.55,18.74
+ORD-00993,2024-01-14,North,Delhi,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,18,106.58,0,64.5,1918.44,757.44
+ORD-00930,2024-01-16,West,Pune,Online,Food,Snacks,Haldirams,Haldiram Bhujia,1,50.52,10,30.21,45.47,18.28
+ORD-01107,2024-01-16,East,Guwahati,Retail,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,1,72.48,15,44.47,61.61,23.81
+ORD-00114,2024-01-17,South,Coimbatore,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,1,79.29,10,58.97,71.36,18.29
+ORD-00724,2024-01-17,East,Ranchi,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,11,13.93,0,8.61,153.23,58.52
+ORD-00367,2024-01-18,North,Delhi,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,12,158.51,5,91.01,1807.01,769.5
+ORD-00143,2024-01-19,South,Chennai,Online,Food,Instant Food,ITC,Yippee Noodles,1,14.41,0,8.75,14.41,5.66
+ORD-00313,2024-01-20,South,Chennai,Retail,Food,Staples,MDH,MDH Mixed Masala,1,83.88,15,53.37,71.3,25.93
+ORD-00849,2024-01-21,North,Chandigarh,Online,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,5,316.21,0,228.1,1581.05,440.55
+ORD-00204,2024-01-22,West,Mumbai,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,12,240.47,20,157.69,2308.51,794.69
+ORD-00833,2024-01-22,North,Chandigarh,Online,Food,Instant Food,HUL,Knorr Soup Mix,1,34.92,0,19.63,34.92,15.29
+ORD-00005,2024-01-23,North,Agra,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,7,76.53,0,53.92,535.71,158.27
+ORD-00061,2024-01-24,East,Kolkata,Retail,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,8,82.55,5,50.02,627.38,247.23
+ORD-00436,2024-01-24,North,Chandigarh,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,14,214.78,5,159.3,2856.57,737.88
+ORD-00634,2024-01-24,West,Pune,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,16,105.86,0,61.1,1693.76,716.16
+ORD-01183,2024-01-24,North,Delhi,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,6,188.18,0,116.92,1129.08,427.56
+ORD-00011,2024-01-26,West,Nagpur,Online,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,8,14.25,20,10.03,91.2,27.01
+ORD-00318,2024-01-26,East,Bhubaneswar,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,14,312.43,5,175.69,4155.32,1818.64
+ORD-00618,2024-01-26,East,Ranchi,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,6,64.96,15,36.08,331.3,147.29
+ORD-00844,2024-01-26,West,Pune,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,18,240.28,10,177.19,3892.54,1022.06
+ORD-01054,2024-01-26,West,Pune,Online,Food,Staples,Tata,Tata Salt 1kg,17,23.96,5,14.6,386.95,151.16
+ORD-00254,2024-01-29,West,Surat,Retail,Household,Paper Products,P&G,Bounty Paper Towels,18,179.8,0,100.0,3236.4,1436.4
+ORD-00572,2024-01-29,West,Mumbai,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,11,207.91,0,136.58,2287.01,784.63
+ORD-00919,2024-01-30,East,Patna,Retail,Household,Paper Products,P&G,Bounty Paper Towels,3,181.83,10,129.18,490.94,142.16
+ORD-00793,2024-01-31,East,Bhubaneswar,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,4,246.72,0,151.82,986.88,379.6
+ORD-00503,2024-02-01,West,Surat,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,8,39.63,0,29.33,317.04,82.4
+ORD-01071,2024-02-02,West,Ahmedabad,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,17,240.48,10,161.54,3679.34,1207.78
+ORD-00871,2024-02-03,South,Hyderabad,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,36,110.72,0,72.27,3985.92,1384.2
+ORD-01160,2024-02-03,West,Nagpur,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,13,216.78,0,156.27,2818.14,786.63
+ORD-00650,2024-02-04,East,Ranchi,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,7,393.44,20,229.5,2203.26,918.06
+ORD-00663,2024-02-04,South,Kochi,Online,Food,Snacks,PepsiCo,Kurkure Masala,11,15.7,15,9.43,146.79,58.62
+ORD-00961,2024-02-05,South,Coimbatore,Retail,Food,Instant Food,ITC,Sunfeast Pasta,5,33.7,10,21.25,151.65,56.03
+ORD-00850,2024-02-06,East,Bhubaneswar,Distributor,Household,Home Care,3M,Scotch Brite Scrub,35,35.62,10,22.38,1122.03,417.06
+ORD-00368,2024-02-07,South,Kochi,Distributor,Beverages,Hot Beverages,HUL,Red Label Tea 500g,2,240.19,10,176.62,432.34,114.43
+ORD-00495,2024-02-07,South,Chennai,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,7,204.46,20,145.65,1144.98,329.34
+ORD-00052,2024-02-08,North,Delhi,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,9,124.15,10,73.54,1005.62,409.94
+ORD-00177,2024-02-08,East,Patna,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,12,197.0,10,109.94,2127.6,940.25
+ORD-00187,2024-02-09,East,Bhubaneswar,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,6,78.77,15,55.1,401.73,120.72
+ORD-00445,2024-02-09,East,Guwahati,Distributor,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,19,230.48,15,134.48,3722.25,1550.4
+ORD-00486,2024-02-09,South,Coimbatore,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,9,39.07,10,26.84,316.47,99.06
+ORD-00735,2024-02-09,East,Ranchi,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,1,294.23,0,195.49,294.23,98.74
+ORD-00009,2024-02-10,West,Pune,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,17,180.7,10,113.82,2764.71,1023.26
+ORD-00202,2024-02-10,East,Kolkata,Distributor,Food,Snacks,ITC,Bingo Mad Angles,25,19.69,0,14.74,492.25,123.75
+ORD-00506,2024-02-10,North,Agra,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,8,49.7,5,31.92,377.72,135.13
+ORD-00099,2024-02-11,East,Kolkata,Distributor,Food,Staples,MDH,MDH Mixed Masala,31,76.99,10,53.88,2148.02,644.77
+ORD-00323,2024-02-11,East,Patna,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,2,121.05,10,76.61,217.89,79.99
+ORD-00088,2024-02-12,North,Chandigarh,Distributor,Household,Home Care,3M,Scotch Brite Scrub,35,36.3,0,20.46,1270.5,554.4
+ORD-00560,2024-02-13,West,Ahmedabad,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,15,34.91,0,25.28,523.65,144.45
+ORD-00691,2024-02-13,East,Bhubaneswar,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,9,393.39,0,277.69,3540.51,1041.3
+ORD-00802,2024-02-13,South,Kochi,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,13,191.63,15,123.08,2117.51,757.48
+ORD-00022,2024-02-15,North,Lucknow,Retail,Household,Home Care,3M,Scotch Brite Scrub,14,34.25,20,19.9,383.6,160.72
+ORD-00110,2024-02-16,West,Mumbai,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,2,373.24,0,214.7,746.48,317.08
+ORD-00276,2024-02-16,North,Agra,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,6,117.72,20,87.69,565.06,144.14
+ORD-00652,2024-02-16,South,Coimbatore,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,7,115.14,10,64.88,725.38,316.64
+ORD-00980,2024-02-17,North,Agra,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,23,239.24,0,166.19,5502.52,1680.15
+ORD-00079,2024-02-18,North,Agra,Retail,Food,Snacks,Parle,Parle-G Biscuits,13,9.86,15,6.92,108.95,32.49
+ORD-00790,2024-02-18,East,Patna,Retail,Food,Snacks,PepsiCo,Kurkure Masala,13,15.72,10,10.63,183.92,59.55
+ORD-01028,2024-02-18,North,Delhi,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,14,40.66,15,24.99,483.85,186.47
+ORD-00425,2024-02-20,South,Coimbatore,Online,Food,Snacks,Parle,Parle-G Biscuits,15,9.78,20,6.06,117.36,44.64
+ORD-00033,2024-02-21,South,Bangalore,Distributor,Beverages,Juices,Dabur,Real Orange Juice 1L,22,116.15,10,82.52,2299.77,665.87
+ORD-00328,2024-02-21,West,Nagpur,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,23,33.48,20,19.32,616.03,260.54
+ORD-01068,2024-02-22,South,Coimbatore,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,11,201.98,10,131.49,1999.6,697.85
+ORD-01169,2024-02-23,North,Chandigarh,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,1,295.35,10,206.33,265.82,80.12
+ORD-00412,2024-02-25,South,Coimbatore,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,25,175.76,10,117.64,3954.6,1307.7
+ORD-00794,2024-02-25,West,Pune,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,23,289.37,0,214.43,6655.51,1723.62
+ORD-00829,2024-02-26,North,Delhi,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,8,56.37,10,31.08,405.86,182.09
+ORD-00521,2024-02-28,North,Chandigarh,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,2,38.72,5,23.68,73.57,28.58
+ORD-00524,2024-02-28,North,Agra,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,10,218.93,10,123.31,1970.37,860.58
+ORD-00120,2024-02-29,East,Bhubaneswar,Distributor,Food,Staples,Marico,Saffola Gold Oil 1L,24,173.0,15,118.23,3529.2,1117.31
+ORD-00673,2024-02-29,East,Bhubaneswar,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,12,199.94,0,135.84,2399.28,769.2
+ORD-00097,2024-03-01,South,Bangalore,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,8,239.51,0,175.52,1916.08,511.92
+ORD-00549,2024-03-01,West,Nagpur,Distributor,Beverages,Juices,ITC,B Natural Pomegranate,25,124.05,15,77.04,2636.06,998.96
+ORD-00581,2024-03-01,South,Hyderabad,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,18,114.49,0,71.58,2060.82,772.38
+ORD-00913,2024-03-01,South,Chennai,Distributor,Food,Snacks,ITC,Bingo Mad Angles,39,19.77,10,12.01,693.93,272.38
+ORD-00169,2024-03-02,North,Jaipur,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,19,64.89,10,41.58,1109.62,398.6
+ORD-00212,2024-03-02,South,Kochi,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,2,125.07,10,82.19,225.13,77.18
+ORD-00709,2024-03-02,East,Guwahati,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,34,303.26,0,196.08,10310.84,3644.12
+ORD-00720,2024-03-05,West,Nagpur,Distributor,Personal Care,Haircare,P&G,Head & Shoulders 400ml,41,330.46,20,242.59,10839.09,2882.14
+ORD-00554,2024-03-07,East,Patna,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,1,122.99,5,83.12,116.84,37.88
+ORD-00732,2024-03-07,North,Chandigarh,Distributor,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,22,39.91,20,22.49,702.42,306.59
+ORD-00766,2024-03-07,West,Nagpur,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,19,38.24,5,24.37,690.23,250.35
+ORD-01014,2024-03-07,North,Lucknow,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,19,220.27,0,145.08,4185.13,1428.61
+ORD-01038,2024-03-07,East,Bhubaneswar,Retail,Food,Snacks,PepsiCo,Kurkure Masala,1,15.07,10,9.0,13.56,5.46
+ORD-01146,2024-03-07,South,Bangalore,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,12,246.16,0,174.95,2953.92,854.52
+ORD-00507,2024-03-08,East,Ranchi,Distributor,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,6,33.57,20,19.67,161.14,66.72
+ORD-00828,2024-03-09,South,Kochi,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,17,233.65,10,142.9,3574.85,1388.48
+ORD-00846,2024-03-09,East,Patna,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,21,181.63,0,100.23,3814.23,1709.4
+ORD-00973,2024-03-09,East,Patna,Retail,Household,Home Care,Godrej,Hit Spray 400ml,2,125.84,10,80.52,226.51,81.58
+ORD-00616,2024-03-10,West,Pune,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,22,14.7,20,8.28,258.72,112.99
+ORD-01118,2024-03-10,South,Coimbatore,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,6,29.04,0,18.54,174.24,63.0
+ORD-00257,2024-03-11,North,Lucknow,Online,Food,Staples,Tata,Tata Salt 1kg,14,24.62,0,17.8,344.68,95.48
+ORD-00697,2024-03-11,West,Mumbai,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,1,211.8,20,121.32,169.44,72.38
+ORD-00781,2024-03-11,West,Nagpur,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,10,124.6,0,79.61,1246.0,449.9
+ORD-01023,2024-03-11,South,Chennai,Online,Food,Instant Food,ITC,Sunfeast Pasta,1,33.29,5,22.6,31.63,10.16
+ORD-01137,2024-03-12,East,Ranchi,Retail,Food,Snacks,Parle,Parle-G Biscuits,16,9.67,5,7.19,146.98,37.7
+ORD-00475,2024-03-13,North,Lucknow,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,19,294.57,20,188.11,4477.46,1618.19
+ORD-00854,2024-03-13,South,Chennai,Online,Household,Cleaning,HUL,Surf Excel Matic 2kg,10,365.46,20,244.38,2923.68,968.64
+ORD-00892,2024-03-13,North,Chandigarh,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,10,214.44,5,156.33,2037.18,552.04
+ORD-00593,2024-03-14,South,Bangalore,Online,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,13,322.83,0,240.84,4196.79,1065.87
+ORD-00032,2024-03-16,South,Chennai,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,11,234.19,0,165.34,2576.09,757.35
+ORD-00237,2024-03-16,South,Hyderabad,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,10,29.03,10,17.66,261.27,102.33
+ORD-00243,2024-03-16,North,Delhi,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,14,181.04,5,113.12,2407.83,903.34
+ORD-00569,2024-03-17,South,Coimbatore,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,2,278.5,0,185.0,557.0,187.0
+ORD-00937,2024-03-17,North,Jaipur,Online,Food,Snacks,Parle,Parle-G Biscuits,3,10.13,15,7.2,25.83,7.47
+ORD-00562,2024-03-18,East,Patna,Retail,Food,Staples,MDH,MDH Mixed Masala,15,79.13,5,55.72,1127.6,333.59
+ORD-00225,2024-03-20,East,Ranchi,Distributor,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,14,13.62,15,7.62,162.08,71.4
+ORD-00278,2024-03-20,North,Jaipur,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,1,221.25,0,128.94,221.25,92.31
+ORD-00907,2024-03-20,East,Bhubaneswar,Distributor,Food,Staples,ITC,Aashirvaad Atta 5kg,10,229.07,0,152.09,2290.7,769.8
+ORD-00388,2024-03-21,North,Lucknow,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,8,57.44,0,38.0,459.52,155.52
+ORD-00540,2024-03-21,East,Ranchi,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,3,225.27,15,150.58,574.44,190.46
+ORD-01145,2024-03-21,North,Chandigarh,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,15,127.2,10,70.85,1717.2,760.73
+ORD-00038,2024-03-22,North,Jaipur,Distributor,Beverages,Juices,Dabur,Real Orange Juice 1L,33,122.51,0,90.06,4042.83,1070.85
+ORD-00051,2024-03-22,West,Mumbai,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,20,217.15,0,142.63,4343.0,1490.4
+ORD-00077,2024-03-22,West,Mumbai,Retail,Household,Home Care,Dabur,Odonil Air Freshener,11,76.28,0,48.23,839.08,308.55
+ORD-00307,2024-03-23,West,Ahmedabad,Online,Personal Care,Skincare,HUL,Lakme CC Cream,10,226.92,10,158.12,2042.28,619.2
+ORD-01043,2024-03-23,North,Lucknow,Online,Food,Snacks,ITC,Bingo Mad Angles,18,20.49,20,11.46,295.06,130.03
+ORD-01157,2024-03-23,East,Bhubaneswar,Retail,Food,Instant Food,ITC,Sunfeast Pasta,7,36.43,5,20.07,242.26,108.79
+ORD-00028,2024-03-24,East,Ranchi,Distributor,Food,Instant Food,PepsiCo,Oats Quaker 500g,7,117.59,0,70.89,823.13,326.9
+ORD-00132,2024-03-24,West,Nagpur,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,14,31.25,10,22.03,393.75,116.17
+ORD-00311,2024-03-24,West,Pune,Distributor,Household,Home Care,Dabur,Odonil Air Freshener,32,75.35,0,53.33,2411.2,704.64
+ORD-00884,2024-03-25,West,Pune,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,4,114.22,5,67.15,434.04,178.87
+ORD-01074,2024-03-25,South,Coimbatore,Retail,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,1,191.05,10,126.63,171.95,57.98
+ORD-00270,2024-03-26,East,Bhubaneswar,Retail,Beverages,Juices,ITC,B Natural Pomegranate,2,127.33,5,92.86,241.93,65.49
+ORD-00940,2024-03-28,South,Chennai,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,25,113.95,10,82.2,2563.88,714.38
+ORD-00667,2024-03-29,West,Mumbai,Distributor,Household,Home Care,Dabur,Odonil Air Freshener,20,71.93,5,42.59,1366.67,557.46
+ORD-01193,2024-03-29,East,Ranchi,Distributor,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,16,36.91,20,22.66,472.45,182.4
+ORD-00815,2024-03-30,East,Bhubaneswar,Retail,Food,Instant Food,ITC,Sunfeast Pasta,1,35.52,5,21.16,33.74,13.64
+ORD-01172,2024-03-30,South,Bangalore,Distributor,Food,Instant Food,ITC,Yippee Noodles,15,14.52,0,9.33,217.8,77.85
+ORD-00588,2024-03-31,East,Guwahati,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,6,58.96,0,41.13,353.76,106.98
+ORD-00863,2024-03-31,South,Coimbatore,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,6,65.69,20,45.17,315.31,98.5
+ORD-00201,2024-04-01,North,Jaipur,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,10,109.91,15,76.35,934.23,285.26
+ORD-00298,2024-04-01,South,Chennai,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,15,249.97,20,140.53,2999.64,1313.28
+ORD-00386,2024-04-01,West,Mumbai,Online,Beverages,Juices,ITC,B Natural Pomegranate,6,119.78,0,89.16,718.68,183.72
+ORD-00615,2024-04-01,North,Lucknow,Retail,Household,Paper Products,P&G,Bounty Paper Towels,6,185.47,5,131.89,1057.18,305.41
+ORD-00196,2024-04-02,East,Patna,Retail,Food,Staples,Tata,Tata Salt 1kg,3,25.48,0,16.39,76.44,27.27
+ORD-00364,2024-04-02,East,Kolkata,Distributor,Food,Snacks,ITC,Bingo Mad Angles,30,19.82,20,10.9,475.68,214.08
+ORD-00443,2024-04-02,North,Jaipur,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,14,217.73,10,147.24,2743.4,888.17
+ORD-00918,2024-04-02,West,Mumbai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,5,279.7,10,164.01,1258.65,520.61
+ORD-01100,2024-04-02,East,Guwahati,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,3,298.98,0,197.98,896.94,303.0
+ORD-01152,2024-04-02,East,Patna,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,6,250.78,10,146.72,1354.21,561.92
+ORD-00172,2024-04-05,South,Bangalore,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,10,128.94,0,95.0,1289.4,339.4
+ORD-00576,2024-04-05,North,Delhi,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,17,79.24,5,50.85,1279.73,458.5
+ORD-00704,2024-04-05,South,Bangalore,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,13,104.59,10,75.28,1223.7,342.93
+ORD-01004,2024-04-05,South,Hyderabad,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,19,322.85,5,189.87,5827.44,2400.29
+ORD-01167,2024-04-05,South,Bangalore,Retail,Food,Instant Food,ITC,Yippee Noodles,3,14.37,0,9.01,43.11,16.08
+ORD-00262,2024-04-07,North,Delhi,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,11,64.71,15,43.12,605.04,201.87
+ORD-00792,2024-04-07,East,Kolkata,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,5,29.97,0,16.9,149.85,65.35
+ORD-00246,2024-04-08,East,Kolkata,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,6,50.74,0,33.14,304.44,105.6
+ORD-00543,2024-04-08,East,Guwahati,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,8,407.26,10,270.44,2932.27,985.1
+ORD-00467,2024-04-09,North,Agra,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,11,31.07,5,21.57,324.68,99.27
+ORD-00587,2024-04-09,North,Delhi,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,3,39.94,0,29.12,119.82,32.46
+ORD-00105,2024-04-10,North,Lucknow,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,19,48.72,0,28.8,925.68,378.48
+ORD-00699,2024-04-10,West,Nagpur,Distributor,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,48,188.86,5,107.89,8612.02,3692.23
+ORD-00909,2024-04-10,West,Mumbai,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,14,222.27,10,123.17,2800.6,1248.66
+ORD-00998,2024-04-11,South,Chennai,Retail,Household,Home Care,Godrej,Good Knight Refill,2,67.74,5,39.57,128.71,53.52
+ORD-00087,2024-04-12,North,Lucknow,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,11,43.18,5,29.13,451.23,146.82
+ORD-00093,2024-04-12,East,Bhubaneswar,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,31,395.25,10,240.78,11027.48,4309.71
+ORD-01186,2024-04-12,South,Chennai,Distributor,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,46,62.34,5,44.64,2724.26,773.49
+ORD-00151,2024-04-13,North,Chandigarh,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,13,36.52,20,27.31,379.81,95.78
+ORD-00873,2024-04-13,South,Kochi,Distributor,Household,Paper Products,P&G,Pampers Baby Wipes 72s,33,283.5,10,209.32,8419.95,2203.15
+ORD-00951,2024-04-14,South,Kochi,Distributor,Food,Instant Food,ITC,Sunfeast Pasta,28,34.17,0,25.24,956.76,250.04
+ORD-00955,2024-04-14,West,Ahmedabad,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,10,286.57,10,197.85,2579.13,798.48
+ORD-01184,2024-04-15,North,Agra,Distributor,Beverages,Juices,Dabur,Real Orange Juice 1L,22,118.78,0,77.38,2613.16,910.8
+ORD-00035,2024-04-16,East,Patna,Distributor,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,18,40.64,10,24.62,658.37,259.52
+ORD-00649,2024-04-16,West,Nagpur,Retail,Household,Home Care,Godrej,Good Knight Refill,12,71.37,0,44.65,856.44,320.64
+ORD-00734,2024-04-16,West,Surat,Online,Personal Care,Skincare,HUL,Lakme CC Cream,14,223.62,10,133.4,2817.61,1136.77
+ORD-00847,2024-04-16,East,Bhubaneswar,Distributor,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,33,86.53,0,52.5,2855.49,1122.99
+ORD-00881,2024-04-16,East,Patna,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,3,227.75,0,144.89,683.25,248.58
+ORD-01016,2024-04-16,North,Delhi,Online,Food,Staples,MDH,MDH Mixed Masala,19,76.78,5,49.62,1385.88,490.24
+ORD-00788,2024-04-17,East,Kolkata,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,15,33.98,15,18.89,433.24,192.4
+ORD-00244,2024-04-19,South,Hyderabad,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,7,109.08,0,78.13,763.56,216.65
+ORD-00541,2024-04-19,East,Ranchi,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,17,115.01,0,65.76,1955.17,837.25
+ORD-00703,2024-04-19,South,Kochi,Retail,Food,Snacks,PepsiCo,Kurkure Masala,15,15.36,15,9.9,195.84,69.61
+ORD-00822,2024-04-19,East,Guwahati,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,5,106.0,15,61.58,450.5,188.79
+ORD-00046,2024-04-20,East,Guwahati,Retail,Household,Paper Products,P&G,Bounty Paper Towels,12,187.15,15,112.63,1908.93,760.1
+ORD-00535,2024-04-21,South,Chennai,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,30,161.87,15,96.53,4127.69,1666.17
+ORD-00591,2024-04-21,West,Surat,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,20,55.57,0,41.35,1111.4,284.4
+ORD-00642,2024-04-22,South,Hyderabad,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,17,291.23,20,161.21,3960.73,1768.27
+ORD-00449,2024-04-23,East,Ranchi,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,14,179.22,10,121.5,2258.17,727.27
+ORD-00466,2024-04-24,East,Ranchi,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,14,28.97,5,19.07,385.3,131.67
+ORD-00682,2024-04-24,South,Chennai,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,4,105.79,0,68.75,423.16,148.16
+ORD-00944,2024-04-24,West,Mumbai,Online,Food,Staples,Marico,Saffola Gold Oil 1L,3,174.59,10,107.1,471.39,182.22
+ORD-00341,2024-04-26,North,Agra,Retail,Food,Staples,ITC,Aashirvaad Atta 5kg,17,230.01,10,140.23,3519.15,1373.63
+ORD-01070,2024-04-26,North,Lucknow,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,34,419.6,0,303.53,14266.4,3946.38
+ORD-00680,2024-04-27,East,Ranchi,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,17,50.02,10,37.29,765.31,194.77
+ORD-00144,2024-04-28,South,Kochi,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,17,19.51,0,14.4,331.67,86.87
+ORD-01027,2024-04-28,South,Coimbatore,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,18,55.49,10,37.37,898.94,293.54
+ORD-01196,2024-04-28,East,Patna,Online,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,12,67.14,10,41.06,725.11,281.66
+ORD-00317,2024-04-29,North,Chandigarh,Retail,Household,Home Care,Dabur,Odonil Air Freshener,13,71.93,20,42.22,748.07,308.98
+ORD-00447,2024-04-29,North,Delhi,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,13,50.59,0,30.95,657.67,255.32
+ORD-00331,2024-04-30,East,Patna,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,1,78.28,10,45.6,70.45,29.41
+ORD-00716,2024-04-30,East,Patna,Retail,Food,Staples,Tata,Tata Salt 1kg,10,25.54,10,17.26,229.86,74.52
+ORD-00441,2024-05-02,North,Jaipur,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,13,211.27,5,117.04,2609.18,1163.74
+ORD-00583,2024-05-02,South,Bangalore,Online,Personal Care,Oral Care,P&G,Oral-B Toothbrush,21,39.65,0,27.29,832.65,259.56
+ORD-00737,2024-05-02,North,Delhi,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,20,36.0,5,23.0,684.0,247.0
+ORD-00839,2024-05-02,North,Jaipur,Online,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,2,321.47,20,185.03,514.35,218.3
+ORD-00345,2024-05-03,West,Mumbai,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,19,261.25,10,153.65,4467.38,1839.96
+ORD-00452,2024-05-03,East,Kolkata,Distributor,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,21,77.23,20,45.39,1297.46,534.91
+ORD-00826,2024-05-04,North,Chandigarh,Retail,Food,Instant Food,HUL,Knorr Soup Mix,5,34.16,15,20.53,145.18,57.93
+ORD-00068,2024-05-05,West,Ahmedabad,Online,Food,Staples,Marico,Saffola Gold Oil 1L,14,173.05,0,112.2,2422.7,851.9
+ORD-01057,2024-05-06,South,Kochi,Online,Food,Staples,MDH,MDH Mixed Masala,15,80.41,0,47.12,1206.15,499.35
+ORD-00820,2024-05-07,North,Chandigarh,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,5,34.73,10,24.79,156.28,44.73
+ORD-01087,2024-05-07,East,Kolkata,Retail,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,3,314.41,10,184.0,848.91,352.11
+ORD-00098,2024-05-08,East,Patna,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,39,410.17,5,285.0,15196.8,4637.55
+ORD-00821,2024-05-08,North,Jaipur,Retail,Food,Staples,MDH,MDH Mixed Masala,6,80.3,20,48.3,385.44,153.6
+ORD-00971,2024-05-08,South,Chennai,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,7,317.95,10,190.78,2003.09,801.17
+ORD-00481,2024-05-09,South,Kochi,Distributor,Food,Instant Food,ITC,Yippee Noodles,6,13.35,10,9.43,72.09,21.17
+ORD-00629,2024-05-10,West,Mumbai,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,4,121.12,15,88.62,411.81,110.5
+ORD-00743,2024-05-10,North,Jaipur,Retail,Food,Staples,MDH,MDH Mixed Masala,8,83.71,0,58.81,669.68,199.2
+ORD-00300,2024-05-11,East,Ranchi,Retail,Household,Home Care,Godrej,Hit Spray 400ml,1,119.08,5,86.83,113.13,30.64
+ORD-00325,2024-05-12,West,Mumbai,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,2,121.3,10,76.32,218.34,80.96
+ORD-00660,2024-05-12,North,Delhi,Distributor,Food,Staples,MDH,MDH Mixed Masala,29,78.38,0,57.17,2273.02,615.09
+ORD-00888,2024-05-12,North,Jaipur,Online,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,4,174.36,5,126.03,662.57,183.65
+ORD-00440,2024-05-13,East,Patna,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,6,254.76,0,181.58,1528.56,439.08
+ORD-00014,2024-05-15,North,Delhi,Distributor,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,6,58.45,0,40.7,350.7,106.5
+ORD-00857,2024-05-15,South,Chennai,Retail,Household,Home Care,Godrej,Good Knight Refill,13,72.06,0,46.61,936.78,330.85
+ORD-00886,2024-05-15,West,Pune,Online,Household,Paper Products,P&G,Bounty Paper Towels,1,173.37,0,99.73,173.37,73.64
+ORD-00640,2024-05-16,West,Pune,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,18,40.95,0,28.08,737.1,231.66
+ORD-00824,2024-05-16,East,Ranchi,Online,Food,Snacks,ITC,Bingo Mad Angles,6,20.86,0,14.66,125.16,37.2
+ORD-00304,2024-05-17,North,Delhi,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,22,29.93,10,17.67,592.61,242.75
+ORD-00967,2024-05-17,North,Jaipur,Online,Food,Snacks,ITC,Bingo Mad Angles,16,19.75,10,14.06,284.4,81.94
+ORD-00327,2024-05-18,North,Lucknow,Online,Household,Home Care,Dabur,Odonil Air Freshener,7,76.72,0,48.97,537.04,194.25
+ORD-00684,2024-05-18,South,Coimbatore,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,12,385.94,5,215.04,4399.72,1948.26
+ORD-00894,2024-05-18,East,Patna,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,9,14.26,0,8.87,128.34,48.51
+ORD-00102,2024-05-19,North,Delhi,Online,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,15,34.55,20,23.06,414.6,137.88
+ORD-00286,2024-05-20,South,Coimbatore,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,8,41.73,0,27.47,333.84,114.08
+ORD-00753,2024-05-20,East,Kolkata,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,3,39.84,10,28.84,107.57,29.7
+ORD-01080,2024-05-20,East,Kolkata,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,43,83.75,0,59.35,3601.25,1049.2
+ORD-00078,2024-05-22,East,Guwahati,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,7,245.36,10,182.56,1545.77,395.64
+ORD-01084,2024-05-23,East,Bhubaneswar,Online,Food,Instant Food,HUL,Knorr Soup Mix,14,33.26,0,22.0,465.64,157.64
+ORD-01161,2024-05-25,South,Coimbatore,Retail,Household,Home Care,3M,Scotch Brite Scrub,16,33.36,0,22.09,533.76,180.32
+ORD-00075,2024-05-27,West,Surat,Online,Food,Staples,Tata,Tata Salt 1kg,3,25.26,0,15.05,75.78,30.63
+ORD-00123,2024-05-27,East,Kolkata,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,9,248.99,0,165.62,2240.91,750.33
+ORD-01037,2024-05-27,East,Guwahati,Retail,Food,Instant Food,ITC,Sunfeast Pasta,1,36.53,5,20.33,34.7,15.39
+ORD-00784,2024-05-28,North,Chandigarh,Distributor,Food,Snacks,PepsiCo,Lay's Classic Salted,14,19.72,20,12.16,220.86,84.67
+ORD-01144,2024-05-28,North,Agra,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,2,385.52,5,228.32,732.49,298.68
+ORD-01182,2024-05-28,East,Ranchi,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,5,217.79,15,140.87,925.61,326.91
+ORD-00284,2024-05-29,North,Lucknow,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,11,259.42,5,159.66,2710.94,1042.49
+ORD-00934,2024-05-30,North,Agra,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,41,30.89,15,22.36,1076.52,297.27
+ORD-00957,2024-05-30,North,Chandigarh,Distributor,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,14,42.22,0,30.45,591.08,164.78
+ORD-00997,2024-05-30,West,Ahmedabad,Distributor,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,13,35.64,0,21.97,463.32,177.71
+ORD-01132,2024-05-30,East,Kolkata,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,3,129.58,0,84.67,388.74,134.73
+ORD-01096,2024-05-31,West,Mumbai,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,23,30.88,5,22.29,674.73,187.69
+ORD-00522,2024-06-02,East,Kolkata,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,5,327.18,0,192.64,1635.9,672.7
+ORD-00129,2024-06-03,North,Chandigarh,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,3,51.66,0,34.77,154.98,50.67
+ORD-00130,2024-06-03,West,Surat,Retail,Food,Staples,MDH,MDH Mixed Masala,24,81.21,10,52.39,1754.14,622.51
+ORD-00148,2024-06-03,North,Jaipur,Distributor,Food,Instant Food,ITC,Sunfeast Pasta,55,36.68,5,20.29,1916.53,856.38
+ORD-00708,2024-06-03,South,Coimbatore,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,51,38.52,5,26.67,1866.29,574.13
+ORD-01089,2024-06-03,South,Kochi,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,15,208.14,15,131.07,2653.78,982.64
+ORD-00083,2024-06-04,South,Chennai,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,11,112.32,0,78.09,1235.52,376.53
+ORD-00538,2024-06-04,North,Jaipur,Distributor,Food,Staples,MDH,MDH Mixed Masala,40,81.2,5,52.15,3085.6,1103.9
+ORD-00434,2024-06-07,East,Guwahati,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,17,30.9,15,17.2,446.5,197.96
+ORD-00109,2024-06-09,North,Jaipur,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,2,117.62,0,88.18,235.24,58.88
+ORD-00216,2024-06-09,West,Surat,Online,Household,Home Care,Godrej,Hit Spray 400ml,2,123.38,10,81.74,222.08,74.95
+ORD-00900,2024-06-09,North,Lucknow,Retail,Household,Paper Products,P&G,Bounty Paper Towels,8,178.22,5,104.58,1354.47,559.66
+ORD-00990,2024-06-09,South,Kochi,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,5,295.4,0,189.7,1477.0,528.5
+ORD-00260,2024-06-10,North,Lucknow,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,51,114.04,0,82.48,5816.04,1609.56
+ORD-01191,2024-06-10,East,Patna,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,9,30.53,20,20.61,219.82,71.42
+ORD-00141,2024-06-12,North,Chandigarh,Online,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,16,36.42,0,20.7,582.72,251.52
+ORD-00718,2024-06-12,East,Kolkata,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,10,125.32,0,76.82,1253.2,485.0
+ORD-00321,2024-06-13,South,Chennai,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,9,418.89,5,233.96,3581.51,1581.15
+ORD-00757,2024-06-14,West,Surat,Online,Food,Instant Food,HUL,Knorr Soup Mix,21,33.41,10,21.37,631.45,227.56
+ORD-00154,2024-06-15,East,Kolkata,Distributor,Food,Staples,MDH,MDH Mixed Masala,33,83.96,0,51.11,2770.68,1084.05
+ORD-00184,2024-06-15,South,Coimbatore,Online,Household,Paper Products,P&G,Bounty Paper Towels,16,176.65,0,129.38,2826.4,756.32
+ORD-00563,2024-06-16,East,Bhubaneswar,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,13,14.46,0,8.24,187.98,80.86
+ORD-00723,2024-06-17,East,Bhubaneswar,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,3,56.25,20,39.17,135.0,40.99
+ORD-00817,2024-06-17,East,Bhubaneswar,Retail,Food,Snacks,ITC,Bingo Mad Angles,1,19.14,5,12.96,18.18,5.87
+ORD-01112,2024-06-18,West,Ahmedabad,Retail,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,8,233.88,15,136.5,1590.38,662.18
+ORD-00329,2024-06-20,North,Lucknow,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,13,36.23,0,25.03,470.99,145.6
+ORD-01138,2024-06-20,South,Coimbatore,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,3,257.21,0,157.38,771.63,299.49
+ORD-01154,2024-06-20,West,Mumbai,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,15,197.13,0,128.63,2956.95,1027.5
+ORD-00066,2024-06-21,East,Kolkata,Distributor,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,43,53.24,0,34.97,2289.32,785.61
+ORD-01075,2024-06-21,West,Ahmedabad,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,16,186.07,5,121.66,2828.26,979.03
+ORD-00164,2024-06-22,West,Surat,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,36,50.71,15,34.79,1551.73,487.15
+ORD-00306,2024-06-22,East,Kolkata,Retail,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,4,147.55,10,109.95,531.18,135.36
+ORD-01119,2024-06-22,South,Chennai,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,1,57.29,20,38.46,45.83,15.06
+ORD-00137,2024-06-23,North,Chandigarh,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,51,279.97,0,197.16,14278.47,4223.31
+ORD-00552,2024-06-23,East,Guwahati,Retail,Food,Snacks,ITC,Bingo Mad Angles,17,20.26,0,14.38,344.42,99.96
+ORD-00706,2024-06-24,North,Jaipur,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,18,187.0,0,126.14,3366.0,1095.48
+ORD-00623,2024-06-26,North,Agra,Online,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,12,30.76,20,22.29,295.3,81.31
+ORD-00024,2024-06-27,South,Chennai,Distributor,Food,Snacks,PepsiCo,Lay's Classic Salted,28,20.19,5,11.59,537.05,228.76
+ORD-00189,2024-06-27,South,Bangalore,Online,Household,Home Care,3M,Scotch Brite Scrub,1,33.6,0,24.96,33.6,8.64
+ORD-00653,2024-06-27,West,Surat,Online,Food,Instant Food,ITC,Yippee Noodles,16,14.01,5,9.56,212.95,67.64
+ORD-01194,2024-06-27,West,Mumbai,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,15,304.54,5,215.36,4339.69,1270.82
+ORD-00602,2024-06-28,East,Guwahati,Retail,Food,Snacks,ITC,Bingo Mad Angles,5,19.17,10,11.65,86.27,33.84
+ORD-00868,2024-06-28,North,Agra,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,10,78.9,10,45.7,710.1,298.8
+ORD-00450,2024-06-30,East,Patna,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,8,41.19,10,23.94,296.57,124.2
+ORD-00738,2024-06-30,East,Guwahati,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,1,109.31,10,78.91,98.38,27.36
+ORD-00390,2024-07-01,North,Agra,Online,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,4,13.8,20,8.39,44.16,17.31
+ORD-00700,2024-07-01,North,Delhi,Retail,Food,Snacks,ITC,Bingo Mad Angles,24,19.92,10,13.85,430.27,131.11
+ORD-00804,2024-07-01,West,Pune,Online,Food,Instant Food,ITC,Yippee Noodles,7,13.51,10,8.02,85.11,34.59
+ORD-01153,2024-07-01,North,Lucknow,Retail,Household,Home Care,Dabur,Odonil Air Freshener,24,73.84,15,44.22,1506.34,604.25
+ORD-00320,2024-07-02,West,Nagpur,Distributor,Household,Home Care,Godrej,Good Knight Refill,41,69.26,0,46.01,2839.66,953.25
+ORD-00200,2024-07-03,South,Bangalore,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,3,408.68,15,298.25,1042.13,281.6
+ORD-00249,2024-07-03,South,Hyderabad,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,19,111.88,15,83.15,1806.86,463.99
+ORD-00211,2024-07-04,West,Pune,Distributor,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,45,77.29,0,48.89,3478.05,1278.0
+ORD-00387,2024-07-04,North,Delhi,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,21,299.73,5,214.53,5979.61,1699.74
+ORD-00633,2024-07-04,North,Delhi,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,14,111.38,0,79.85,1559.32,441.42
+ORD-01174,2024-07-04,North,Agra,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,12,185.9,0,132.42,2230.8,641.76
+ORD-00039,2024-07-05,South,Hyderabad,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,11,66.06,0,43.03,726.66,253.33
+ORD-00315,2024-07-07,East,Patna,Retail,Food,Snacks,ITC,Bingo Mad Angles,4,20.14,15,11.3,68.48,30.06
+ORD-00433,2024-07-08,North,Jaipur,Retail,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,7,134.79,15,100.67,802.0,203.01
+ORD-00049,2024-07-09,West,Surat,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,24,120.13,0,75.21,2883.12,1078.08
+ORD-00598,2024-07-09,South,Chennai,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,2,80.12,10,45.84,144.22,61.7
+ORD-00152,2024-07-10,West,Ahmedabad,Online,Beverages,Juices,Hector Bev,Paper Boat Aamras,13,31.09,0,18.8,404.17,159.77
+ORD-00401,2024-07-10,West,Pune,Online,Beverages,Hot Beverages,HUL,Red Label Tea 500g,21,240.85,20,136.83,4046.28,1747.54
+ORD-00964,2024-07-10,North,Agra,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,12,29.06,5,17.11,331.28,136.23
+ORD-00862,2024-07-11,South,Kochi,Distributor,Food,Snacks,Haldirams,Haldiram Bhujia,21,47.73,20,32.54,801.86,255.19
+ORD-01123,2024-07-11,East,Bhubaneswar,Retail,Food,Staples,Tata,Tata Salt 1kg,18,25.99,0,18.05,467.82,142.92
+ORD-00485,2024-07-15,West,Ahmedabad,Online,Household,Paper Products,P&G,Whisper Ultra Pads 30s,22,215.5,15,127.06,4029.85,1653.83
+ORD-00491,2024-07-15,West,Nagpur,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,2,217.29,20,130.61,347.66,138.69
+ORD-00363,2024-07-17,West,Surat,Distributor,Food,Staples,Marico,Saffola Gold Oil 1L,7,185.42,15,133.75,1103.25,307.44
+ORD-00382,2024-07-17,East,Kolkata,Distributor,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,4,78.43,20,55.47,250.98,73.47
+ORD-00031,2024-07-18,West,Nagpur,Online,Food,Instant Food,HUL,Knorr Soup Mix,24,35.16,10,23.22,759.46,257.9
+ORD-00167,2024-07-18,East,Bhubaneswar,Retail,Food,Instant Food,HUL,Knorr Soup Mix,5,35.32,0,24.08,176.6,56.2
+ORD-00906,2024-07-18,South,Kochi,Online,Personal Care,Skincare,HUL,Lakme CC Cream,5,222.86,10,142.45,1002.87,361.85
+ORD-00247,2024-07-19,South,Hyderabad,Retail,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,16,167.14,0,105.15,2674.24,991.84
+ORD-00902,2024-07-19,North,Lucknow,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,6,121.68,5,73.51,693.58,274.57
+ORD-00285,2024-07-20,West,Mumbai,Online,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,18,66.56,5,41.51,1138.18,428.36
+ORD-01053,2024-07-20,West,Ahmedabad,Distributor,Household,Home Care,Henkel,Pril Dish Liquid 750ml,21,117.52,20,68.46,1974.34,824.21
+ORD-00106,2024-07-21,South,Coimbatore,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,10,133.75,0,96.52,1337.5,372.3
+ORD-00163,2024-07-21,East,Guwahati,Distributor,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,45,210.45,10,146.0,8523.23,2610.22
+ORD-00233,2024-07-21,North,Agra,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,3,313.34,10,217.76,846.02,258.07
+ORD-00393,2024-07-22,South,Chennai,Online,Household,Paper Products,J&J,Stayfree Pads 28s,8,203.72,5,142.53,1548.27,465.04
+ORD-00419,2024-07-24,West,Pune,Online,Household,Home Care,Dabur,Odonil Air Freshener,6,75.58,10,54.49,408.13,113.89
+ORD-00514,2024-07-24,South,Chennai,Online,Food,Instant Food,ITC,Yippee Noodles,21,13.35,0,9.58,280.35,79.17
+ORD-00234,2024-07-26,South,Coimbatore,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,18,390.76,5,226.32,6682.0,2811.92
+ORD-00427,2024-07-26,North,Agra,Online,Food,Instant Food,ITC,Yippee Noodles,18,14.53,5,10.8,248.46,63.78
+ORD-00626,2024-07-26,North,Jaipur,Retail,Food,Snacks,PepsiCo,Kurkure Masala,14,15.64,15,9.58,186.12,72.11
+ORD-00730,2024-07-26,East,Kolkata,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,1,375.04,5,245.48,356.29,123.08
+ORD-00756,2024-07-27,West,Mumbai,Distributor,Food,Staples,Marico,Saffola Gold Oil 1L,22,186.2,10,106.94,3686.76,1569.35
+ORD-00898,2024-07-27,East,Patna,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,16,249.57,20,176.74,3194.5,932.22
+ORD-01067,2024-07-27,North,Chandigarh,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,21,34.05,0,20.4,715.05,286.65
+ORD-01115,2024-07-27,West,Surat,Retail,Household,Home Care,Dabur,Odonil Air Freshener,21,77.54,10,43.86,1465.51,636.55
+ORD-01199,2024-07-27,South,Bangalore,Retail,Household,Home Care,Godrej,Good Knight Refill,12,67.02,0,46.55,804.24,245.64
+ORD-00377,2024-07-28,West,Pune,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,17,83.41,10,61.84,1276.17,330.02
+ORD-00453,2024-07-28,West,Surat,Online,Household,Home Care,Godrej,Hit Spray 400ml,10,122.04,10,79.73,1098.36,380.79
+ORD-00160,2024-07-29,North,Chandigarh,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,8,117.43,15,67.47,798.52,339.73
+ORD-00027,2024-07-30,North,Delhi,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,14,57.09,5,34.65,759.3,298.45
+ORD-00180,2024-07-30,East,Guwahati,Distributor,Personal Care,Haircare,P&G,Head & Shoulders 400ml,46,335.36,5,242.94,14655.23,4038.75
+ORD-00428,2024-07-30,West,Pune,Retail,Household,Paper Products,P&G,Bounty Paper Towels,20,187.14,0,107.28,3742.8,1597.2
+ORD-01197,2024-07-30,West,Surat,Online,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,18,162.58,0,114.36,2926.44,867.96
+ORD-00239,2024-07-31,South,Coimbatore,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,53,171.48,15,101.5,7725.17,3152.6
+ORD-01179,2024-07-31,East,Patna,Retail,Beverages,Hot Beverages,HUL,Red Label Tea 500g,9,249.38,15,144.86,1907.76,799.58
+ORD-00611,2024-08-01,West,Ahmedabad,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,13,407.12,0,225.93,5292.56,2355.47
+ORD-01129,2024-08-01,East,Guwahati,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,9,125.8,5,86.74,1075.59,333.96
+ORD-00309,2024-08-02,North,Jaipur,Online,Food,Snacks,Haldirams,Haldiram Bhujia,3,52.41,0,37.44,157.23,44.91
+ORD-01015,2024-08-02,East,Kolkata,Distributor,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,50,167.81,15,121.66,7131.93,1961.38
+ORD-00158,2024-08-03,North,Agra,Online,Household,Home Care,Dabur,Odonil Air Freshener,24,74.58,0,43.07,1789.92,756.24
+ORD-00754,2024-08-05,West,Pune,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,6,28.88,0,17.38,173.28,69.0
+ORD-00797,2024-08-05,West,Surat,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,15,13.7,15,9.45,174.67,54.19
+ORD-00811,2024-08-05,South,Hyderabad,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,26,40.71,0,23.82,1058.46,439.14
+ORD-00025,2024-08-06,South,Coimbatore,Retail,Food,Staples,MDH,MDH Mixed Masala,10,80.52,10,47.58,724.68,296.46
+ORD-00755,2024-08-06,South,Coimbatore,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,24,62.95,20,37.81,1208.64,482.69
+ORD-00932,2024-08-06,North,Agra,Distributor,Household,Cleaning,HUL,Surf Excel Matic 2kg,1,372.95,5,278.26,354.3,89.96
+ORD-00147,2024-08-07,West,Pune,Retail,Food,Instant Food,ITC,Yippee Noodles,23,13.39,20,8.72,246.38,85.93
+ORD-00596,2024-08-07,North,Jaipur,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,18,280.86,10,194.01,4549.93,1406.97
+ORD-01055,2024-08-07,West,Mumbai,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,5,215.93,0,132.02,1079.65,419.55
+ORD-01079,2024-08-07,West,Surat,Retail,Household,Home Care,Godrej,Good Knight Refill,19,71.51,0,52.04,1358.69,369.93
+ORD-00332,2024-08-08,South,Bangalore,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,19,35.05,0,25.67,665.95,178.22
+ORD-00438,2024-08-08,South,Coimbatore,Retail,Food,Instant Food,ITC,Yippee Noodles,16,14.43,20,10.41,184.7,51.46
+ORD-00444,2024-08-08,West,Mumbai,Online,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,11,53.99,5,36.23,564.2,185.59
+ORD-00256,2024-08-09,North,Chandigarh,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,22,82.08,15,48.73,1534.9,623.64
+ORD-00124,2024-08-10,West,Surat,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,15,106.39,15,60.39,1356.47,586.5
+ORD-00297,2024-08-10,West,Surat,Retail,Household,Paper Products,P&G,Bounty Paper Towels,7,174.11,5,105.34,1157.83,457.32
+ORD-00431,2024-08-10,East,Bhubaneswar,Distributor,Beverages,Juices,PepsiCo,Tropicana Apple 1L,17,126.55,5,74.84,2043.78,835.12
+ORD-00389,2024-08-11,South,Hyderabad,Retail,Household,Paper Products,P&G,Bounty Paper Towels,15,178.79,0,122.41,2681.85,845.7
+ORD-00861,2024-08-11,South,Bangalore,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,12,62.88,20,39.16,603.65,227.71
+ORD-01076,2024-08-11,East,Kolkata,Retail,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,8,34.21,15,24.87,232.63,63.51
+ORD-00484,2024-08-12,North,Lucknow,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,24,393.45,15,275.05,8026.38,2415.36
+ORD-00487,2024-08-12,North,Delhi,Retail,Household,Home Care,Dabur,Odonil Air Freshener,25,72.68,10,49.5,1635.3,521.55
+ORD-00069,2024-08-13,North,Lucknow,Online,Personal Care,Skincare,Nivea,Nivea Body Lotion 200ml,25,187.56,10,125.52,4220.1,1395.9
+ORD-00551,2024-08-13,East,Kolkata,Distributor,Household,Paper Products,P&G,Pampers Baby Wipes 72s,46,278.78,15,157.79,10900.3,4730.71
+ORD-00655,2024-08-13,West,Pune,Retail,Household,Home Care,Henkel,Pril Dish Liquid 750ml,25,118.55,10,82.43,2667.38,812.7
+ORD-00312,2024-08-14,South,Bangalore,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,3,245.47,0,151.79,736.41,281.04
+ORD-00986,2024-08-14,West,Surat,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,66,38.9,5,23.7,2439.03,953.04
+ORD-00516,2024-08-15,East,Kolkata,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,14,218.35,0,156.92,3056.9,860.02
+ORD-00555,2024-08-15,South,Coimbatore,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,3,219.13,15,126.08,558.78,237.28
+ORD-00705,2024-08-15,East,Kolkata,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,8,199.38,15,138.14,1355.78,416.43
+ORD-01005,2024-08-16,East,Ranchi,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,16,283.86,0,208.76,4541.76,1201.6
+ORD-00662,2024-08-17,East,Guwahati,Distributor,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,22,226.01,10,161.93,4475.0,1268.78
+ORD-00852,2024-08-17,North,Chandigarh,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,12,308.2,15,224.81,3143.64,850.58
+ORD-00921,2024-08-17,West,Nagpur,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,9,214.17,0,160.37,1927.53,484.2
+ORD-00639,2024-08-18,East,Guwahati,Retail,Household,Home Care,Henkel,Pril Dish Liquid 750ml,4,112.46,15,64.6,382.36,162.72
+ORD-00780,2024-08-18,West,Nagpur,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,17,37.82,5,22.45,610.79,248.23
+ORD-00480,2024-08-19,South,Bangalore,Online,Personal Care,Skincare,HUL,Lakme CC Cream,3,217.8,5,151.31,620.73,189.5
+ORD-00726,2024-08-19,South,Hyderabad,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,3,299.52,0,168.46,898.56,393.18
+ORD-01064,2024-08-19,North,Lucknow,Retail,Food,Snacks,PepsiCo,Kurkure Masala,17,15.1,20,9.93,205.36,70.31
+ORD-00647,2024-08-20,North,Chandigarh,Retail,Household,Home Care,Dabur,Odonil Air Freshener,10,74.34,0,44.57,743.4,297.7
+ORD-00291,2024-08-21,North,Lucknow,Online,Household,Home Care,Dabur,Odonil Air Freshener,15,74.3,20,55.2,891.6,229.2
+ORD-00778,2024-08-21,West,Pune,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,17,186.52,20,130.61,2536.67,760.38
+ORD-01181,2024-08-21,North,Chandigarh,Retail,Household,Home Care,Henkel,Pril Dish Liquid 750ml,6,119.6,10,79.82,645.84,214.81
+ORD-00370,2024-08-22,West,Nagpur,Retail,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,5,174.13,0,109.26,870.65,324.35
+ORD-00508,2024-08-22,South,Kochi,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,18,398.15,5,226.16,6808.36,2941.03
+ORD-01131,2024-08-22,West,Pune,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,9,285.56,5,176.6,2441.54,931.61
+ORD-00084,2024-08-24,West,Pune,Online,Household,Home Care,Dabur,Odonil Air Freshener,17,75.39,20,48.33,1025.3,368.02
+ORD-00765,2024-08-24,South,Chennai,Online,Food,Instant Food,HUL,Knorr Soup Mix,20,36.42,0,21.9,728.4,290.4
+ORD-00777,2024-08-24,South,Coimbatore,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,6,124.19,5,89.45,707.88,198.02
+ORD-00003,2024-08-26,East,Kolkata,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,14,285.37,0,211.59,3995.18,1032.92
+ORD-00664,2024-08-26,North,Jaipur,Retail,Food,Staples,MDH,MDH Mixed Masala,11,79.39,5,57.63,829.63,227.39
+ORD-00251,2024-08-27,North,Lucknow,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,21,116.2,0,72.94,2440.2,908.46
+ORD-00539,2024-08-27,West,Pune,Retail,Beverages,Juices,Coca-Cola,Maaza Mango 600ml,25,33.48,5,21.3,795.15,289.27
+ORD-00617,2024-08-27,West,Mumbai,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,9,291.62,0,171.24,2624.58,1083.42
+ORD-00303,2024-08-28,North,Chandigarh,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,44,320.44,15,196.05,11984.46,4652.19
+ORD-00557,2024-08-28,South,Kochi,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,2,129.8,20,80.29,207.68,79.22
+ORD-01063,2024-08-28,North,Delhi,Retail,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,8,236.52,10,148.01,1702.94,637.27
+ORD-00060,2024-08-29,East,Patna,Distributor,Food,Staples,Marico,Saffola Gold Oil 1L,38,175.39,15,117.87,5665.1,1857.9
+ORD-01200,2024-08-30,West,Mumbai,Retail,Household,Paper Products,P&G,Bounty Paper Towels,2,175.5,10,100.09,315.9,135.74
+ORD-00062,2024-09-02,East,Ranchi,Online,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,17,38.84,15,27.25,561.24,167.48
+ORD-00252,2024-09-02,South,Coimbatore,Online,Beverages,Juices,ITC,B Natural Pomegranate,20,127.42,0,74.33,2548.4,1061.8
+ORD-00542,2024-09-02,West,Ahmedabad,Retail,Food,Snacks,PepsiCo,Kurkure Masala,6,15.48,0,10.56,92.88,29.52
+ORD-00584,2024-09-02,South,Kochi,Retail,Food,Instant Food,ITC,Yippee Noodles,20,13.79,0,8.23,275.8,111.2
+ORD-00966,2024-09-02,North,Delhi,Online,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,8,57.46,10,36.09,413.71,153.86
+ORD-01002,2024-09-02,West,Mumbai,Online,Food,Snacks,ITC,Bingo Mad Angles,15,20.71,0,13.45,310.65,108.9
+ORD-00494,2024-09-03,North,Lucknow,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,12,143.1,20,88.25,1373.76,526.56
+ORD-01189,2024-09-04,West,Ahmedabad,Retail,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,24,169.58,5,120.6,3866.42,1116.74
+ORD-00411,2024-09-05,North,Chandigarh,Distributor,Beverages,Juices,ITC,B Natural Pomegranate,13,131.16,15,77.89,1449.32,588.63
+ORD-01151,2024-09-05,East,Patna,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,11,214.88,5,136.11,2245.5,823.15
+ORD-00115,2024-09-06,East,Patna,Online,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,11,40.84,0,29.37,449.24,126.17
+ORD-00371,2024-09-06,East,Ranchi,Distributor,Household,Paper Products,P&G,Whisper Ultra Pads 30s,18,205.25,10,131.48,3325.05,1195.07
+ORD-00761,2024-09-06,West,Mumbai,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,13,20.83,10,15.16,243.71,66.34
+ORD-00127,2024-09-08,South,Chennai,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,21,117.99,15,80.07,2106.12,676.87
+ORD-00827,2024-09-08,South,Chennai,Online,Food,Instant Food,ITC,Sunfeast Pasta,19,34.64,0,25.36,658.16,176.32
+ORD-00896,2024-09-08,North,Delhi,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,21,43.79,0,29.51,919.59,299.88
+ORD-00415,2024-09-09,North,Jaipur,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,15,218.44,15,135.46,2785.11,1057.99
+ORD-00614,2024-09-09,North,Chandigarh,Retail,Household,Home Care,3M,Scotch Brite Scrub,14,34.55,5,21.43,459.51,174.5
+ORD-00791,2024-09-09,West,Surat,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,5,118.64,15,73.05,504.22,193.76
+ORD-00407,2024-09-10,North,Agra,Distributor,Household,Cleaning,P&G,Ariel Detergent 2kg,16,383.08,5,222.2,5822.82,2445.38
+ORD-00945,2024-09-10,West,Pune,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,6,109.5,20,81.0,525.6,136.8
+ORD-01019,2024-09-10,North,Agra,Online,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,18,40.0,20,25.13,576.0,214.13
+ORD-00168,2024-09-11,East,Ranchi,Online,Food,Snacks,PepsiCo,Lay's Classic Salted,6,20.9,5,14.7,119.13,35.34
+ORD-01116,2024-09-11,South,Bangalore,Distributor,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,33,77.55,20,50.25,2047.32,720.72
+ORD-00414,2024-09-12,North,Lucknow,Retail,Food,Instant Food,PepsiCo,Oats Quaker 500g,19,123.03,0,83.89,2337.57,743.66
+ORD-00471,2024-09-12,North,Delhi,Distributor,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,36,302.42,0,214.78,10887.12,3155.04
+ORD-00994,2024-09-14,West,Nagpur,Online,Food,Instant Food,HUL,Knorr Soup Mix,5,36.61,5,20.52,173.9,76.43
+ORD-00145,2024-09-15,West,Mumbai,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,25,114.57,10,73.49,2577.83,924.3
+ORD-00071,2024-09-16,North,Lucknow,Retail,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,21,77.26,0,43.65,1622.46,705.81
+ORD-00091,2024-09-16,West,Nagpur,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,18,204.38,5,122.85,3494.9,1394.16
+ORD-00454,2024-09-19,East,Patna,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,4,300.25,0,182.53,1201.0,470.88
+ORD-00229,2024-09-20,West,Ahmedabad,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,16,311.3,20,198.1,3984.64,1448.96
+ORD-00248,2024-09-20,South,Kochi,Retail,Household,Cleaning,P&G,Ariel Detergent 2kg,21,388.23,0,221.43,8152.83,3502.8
+ORD-00424,2024-09-21,South,Chennai,Online,Food,Snacks,PepsiCo,Lay's Classic Salted,13,20.99,10,14.36,245.58,77.57
+ORD-01190,2024-09-21,West,Mumbai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,13,289.79,0,188.79,3767.27,1313.0
+ORD-00646,2024-09-23,East,Patna,Retail,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,11,13.48,10,9.6,133.45,38.41
+ORD-00221,2024-09-24,West,Surat,Online,Household,Cleaning,HUL,Surf Excel Matic 2kg,22,381.12,5,284.12,7965.41,2027.3
+ORD-00612,2024-09-24,South,Kochi,Online,Personal Care,Skincare,HUL,Lakme CC Cream,9,223.11,20,157.57,1606.39,471.89
+ORD-00712,2024-09-24,South,Chennai,Retail,Household,Home Care,Dabur,Odonil Air Freshener,20,77.14,0,46.55,1542.8,611.8
+ORD-00070,2024-09-25,South,Coimbatore,Online,Household,Home Care,Henkel,Pril Dish Liquid 750ml,21,120.64,5,81.34,2406.77,784.03
+ORD-00578,2024-09-25,North,Lucknow,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,4,38.5,5,24.69,146.3,52.48
+ORD-00929,2024-09-25,North,Lucknow,Retail,Food,Instant Food,ITC,Sunfeast Pasta,15,34.92,10,20.36,471.42,196.56
+ORD-00182,2024-09-26,West,Pune,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,16,31.34,0,17.36,501.44,223.68
+ORD-00366,2024-09-26,West,Ahmedabad,Retail,Food,Snacks,PepsiCo,Kurkure Masala,12,14.25,10,9.4,153.9,52.38
+ORD-00532,2024-09-29,North,Lucknow,Retail,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,22,302.86,5,181.4,6329.77,2538.51
+ORD-00335,2024-09-30,West,Nagpur,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,5,232.51,5,150.28,1104.42,390.59
+ORD-00519,2024-09-30,East,Bhubaneswar,Retail,Household,Paper Products,P&G,Bounty Paper Towels,19,179.87,0,107.3,3417.53,1378.83
+ORD-00764,2024-09-30,North,Jaipur,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,18,187.22,0,122.34,3369.96,1167.84
+ORD-00111,2024-10-01,East,Guwahati,Distributor,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,48,131.37,0,75.26,6305.76,2693.28
+ORD-00128,2024-10-01,East,Patna,Online,Food,Staples,Marico,Saffola Gold Oil 1L,20,182.36,5,102.35,3464.84,1520.19
+ORD-00373,2024-10-01,East,Patna,Distributor,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,49,310.12,10,177.72,13676.29,5838.84
+ORD-01163,2024-10-01,South,Coimbatore,Online,Household,Home Care,Godrej,Good Knight Refill,22,71.76,5,50.15,1499.78,451.65
+ORD-00013,2024-10-02,East,Ranchi,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,1,130.51,20,87.41,104.41,34.48
+ORD-00496,2024-10-02,East,Guwahati,Distributor,Food,Instant Food,ITC,Yippee Noodles,28,13.62,10,9.28,343.22,109.37
+ORD-00400,2024-10-03,North,Delhi,Distributor,Food,Instant Food,PepsiCo,Oats Quaker 500g,3,118.86,5,78.49,338.75,115.05
+ORD-00674,2024-10-03,South,Chennai,Distributor,Beverages,Juices,PepsiCo,Tropicana Apple 1L,49,124.15,10,74.74,5475.02,2178.98
+ORD-00096,2024-10-04,North,Chandigarh,Retail,Food,Instant Food,ITC,Yippee Noodles,13,14.33,0,8.82,186.29,71.63
+ORD-00671,2024-10-05,East,Patna,Retail,Food,Snacks,PepsiCo,Kurkure Masala,21,15.02,0,10.32,315.42,98.7
+ORD-01012,2024-10-05,West,Nagpur,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,23,401.06,10,295.57,8301.94,2183.64
+ORD-00181,2024-10-06,North,Agra,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,22,221.84,0,149.92,4880.48,1582.24
+ORD-01134,2024-10-06,East,Kolkata,Online,Household,Home Care,Dabur,Odonil Air Freshener,6,76.11,0,55.76,456.66,122.1
+ORD-00089,2024-10-08,East,Bhubaneswar,Distributor,Household,Cleaning,HUL,Surf Excel Matic 2kg,2,377.86,5,211.3,717.93,316.46
+ORD-00880,2024-10-08,West,Pune,Distributor,Food,Staples,MDH,MDH Mixed Masala,31,82.79,0,45.63,2566.49,1151.96
+ORD-01133,2024-10-08,South,Kochi,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,13,128.41,0,88.64,1669.33,517.01
+ORD-01121,2024-10-09,West,Surat,Online,Food,Snacks,Haldirams,Haldiram Bhujia,8,47.64,0,34.5,381.12,105.12
+ORD-00843,2024-10-10,West,Mumbai,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,15,225.86,0,141.25,3387.9,1269.15
+ORD-00231,2024-10-11,South,Kochi,Online,Food,Snacks,PepsiCo,Lay's Classic Salted,15,20.89,15,14.67,266.35,79.31
+ORD-00059,2024-10-12,West,Pune,Online,Personal Care,Oral Care,J&J,Listerine Mouthwash 500ml,19,236.32,15,169.0,3816.57,1087.22
+ORD-00287,2024-10-13,North,Chandigarh,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,10,278.51,20,176.57,2228.08,815.52
+ORD-00455,2024-10-14,West,Nagpur,Retail,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,24,104.71,0,58.05,2513.04,1119.84
+ORD-00501,2024-10-14,East,Bhubaneswar,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,42,14.29,5,9.48,570.17,191.92
+ORD-00559,2024-10-14,South,Bangalore,Retail,Personal Care,Skincare,HUL,Fair & Lovely Cream 50g,2,56.41,0,32.92,112.82,46.98
+ORD-00001,2024-10-16,North,Delhi,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,3,38.9,20,25.99,93.36,30.98
+ORD-00982,2024-10-18,North,Chandigarh,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,11,14.32,0,8.18,157.52,67.54
+ORD-01111,2024-10-18,South,Chennai,Retail,Food,Instant Food,HUL,Knorr Soup Mix,23,34.23,5,19.53,747.93,321.19
+ORD-01177,2024-10-19,North,Jaipur,Distributor,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,29,108.27,15,76.6,2668.86,780.67
+ORD-00135,2024-10-20,East,Bhubaneswar,Retail,Food,Instant Food,ITC,Sunfeast Pasta,12,35.03,0,21.43,420.36,163.2
+ORD-00150,2024-10-20,South,Kochi,Distributor,Household,Paper Products,P&G,Whisper Ultra Pads 30s,57,216.54,0,152.71,12342.78,3638.31
+ORD-00334,2024-10-20,East,Guwahati,Distributor,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,47,204.08,5,133.49,9112.17,3151.84
+ORD-00779,2024-10-22,East,Guwahati,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,17,30.08,15,19.39,434.66,154.47
+ORD-00858,2024-10-22,West,Ahmedabad,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,8,255.34,20,161.14,1634.18,602.88
+ORD-00273,2024-10-23,North,Lucknow,Retail,Food,Snacks,ITC,Bingo Mad Angles,22,20.28,0,14.76,446.16,121.44
+ORD-00707,2024-10-23,East,Guwahati,Retail,Food,Snacks,Haldirams,Haldiram Bhujia,12,51.13,15,32.6,521.53,189.01
+ORD-00333,2024-10-24,South,Coimbatore,Distributor,Beverages,Juices,ITC,B Natural Pomegranate,57,128.81,5,95.76,6975.06,1789.66
+ORD-00548,2024-10-25,North,Lucknow,Retail,Household,Paper Products,P&G,Bounty Paper Towels,3,188.55,0,108.88,565.65,239.01
+ORD-00648,2024-10-25,East,Ranchi,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,19,245.94,0,151.31,4672.86,1797.97
+ORD-00867,2024-10-25,South,Kochi,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,6,304.83,5,184.12,1737.53,688.05
+ORD-00744,2024-10-29,South,Hyderabad,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,15,116.44,0,76.63,1746.6,597.15
+ORD-00767,2024-10-29,East,Patna,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,10,41.2,10,25.7,370.8,139.5
+ORD-01062,2024-10-29,East,Guwahati,Distributor,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,20,77.28,0,56.88,1545.6,408.0
+ORD-01168,2024-10-30,West,Surat,Online,Food,Instant Food,HUL,Knorr Soup Mix,4,33.74,20,22.6,107.97,35.65
+ORD-00314,2024-10-31,South,Coimbatore,Distributor,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,34,39.32,5,27.11,1270.04,394.38
+ORD-00920,2024-10-31,South,Kochi,Retail,Household,Paper Products,J&J,Stayfree Pads 28s,10,194.86,20,122.16,1558.88,581.6
+ORD-00936,2024-10-31,South,Bangalore,Distributor,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,50,285.33,10,205.78,12839.85,3579.75
+ORD-01170,2024-10-31,West,Nagpur,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,8,41.45,5,26.71,315.02,112.02
+ORD-00112,2024-11-01,South,Kochi,Retail,Beverages,Juices,Hector Bev,Paper Boat Aamras,19,30.98,10,21.56,529.76,161.08
+ORD-00283,2024-11-02,West,Pune,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,29,283.37,0,176.98,8217.73,3085.31
+ORD-00565,2024-11-03,South,Coimbatore,Retail,Food,Snacks,Parle,Parle-G Biscuits,5,9.63,0,6.64,48.15,14.95
+ORD-01024,2024-11-03,West,Mumbai,Distributor,Personal Care,Skincare,HUL,Ponds Cold Cream 100g,27,88.25,15,48.7,2025.34,907.67
+ORD-01086,2024-11-03,South,Hyderabad,Distributor,Personal Care,Oral Care,P&G,Oral-B Toothbrush,55,39.96,10,24.83,1978.02,748.94
+ORD-00117,2024-11-04,East,Kolkata,Online,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,23,199.63,0,136.04,4591.49,1462.57
+ORD-00468,2024-11-05,West,Pune,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,21,212.37,10,144.03,4013.79,1291.63
+ORD-00799,2024-11-05,South,Coimbatore,Online,Food,Snacks,PepsiCo,Kurkure Masala,14,14.66,20,10.02,164.19,51.97
+ORD-00959,2024-11-05,East,Patna,Distributor,Household,Paper Products,P&G,Whisper Ultra Pads 30s,3,199.59,10,110.39,538.89,240.84
+ORD-00403,2024-11-06,South,Kochi,Distributor,Food,Snacks,ITC,Bingo Mad Angles,34,19.46,5,11.61,628.56,253.56
+ORD-00420,2024-11-06,North,Lucknow,Retail,Beverages,Cold Drinks,PepsiCo,Pepsi 750ml,26,38.03,10,25.59,889.9,291.1
+ORD-00513,2024-11-06,West,Surat,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,13,114.08,20,76.88,1186.43,386.88
+ORD-00645,2024-11-06,West,Surat,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,29,217.61,15,161.94,5364.09,1372.27
+ORD-01008,2024-11-07,North,Delhi,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,7,132.15,20,97.89,740.04,191.86
+ORD-01056,2024-11-07,East,Patna,Distributor,Household,Home Care,Godrej,Good Knight Refill,3,69.58,15,51.71,177.43,45.57
+ORD-00350,2024-11-08,North,Delhi,Online,Food,Staples,Marico,Saffola Gold Oil 1L,13,177.84,20,114.69,1849.54,656.76
+ORD-00698,2024-11-08,West,Pune,Retail,Household,Cleaning,HUL,Surf Excel Matic 2kg,17,376.82,5,251.51,6085.64,2023.76
+ORD-00917,2024-11-08,East,Patna,Distributor,Food,Snacks,PepsiCo,Kurkure Masala,25,15.42,0,8.94,385.5,162.0
+ORD-00864,2024-11-09,North,Lucknow,Online,Beverages,Juices,PepsiCo,Tropicana Apple 1L,10,135.95,20,90.86,1087.6,360.72
+ORD-00086,2024-11-10,South,Kochi,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,41,176.98,0,100.87,7256.18,3120.51
+ORD-00134,2024-11-10,South,Hyderabad,Online,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,14,122.51,0,81.08,1715.14,580.02
+ORD-00687,2024-11-10,South,Coimbatore,Distributor,Food,Instant Food,PepsiCo,Oats Quaker 500g,22,116.17,0,81.74,2555.74,757.46
+ORD-00848,2024-11-12,North,Agra,Online,Food,Staples,MDH,MDH Mixed Masala,23,79.83,5,48.56,1744.29,683.25
+ORD-00040,2024-11-13,West,Ahmedabad,Online,Personal Care,Oral Care,HUL,Pepsodent Germicheck 200g,9,72.69,10,48.93,588.79,192.46
+ORD-00567,2024-11-14,East,Patna,Online,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,2,247.07,10,148.65,444.73,177.16
+ORD-00404,2024-11-15,South,Coimbatore,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,4,333.37,0,248.73,1333.48,338.56
+ORD-00310,2024-11-17,East,Guwahati,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,1,39.4,0,22.05,39.4,17.35
+ORD-00856,2024-11-17,North,Jaipur,Distributor,Household,Home Care,3M,Scotch Brite Scrub,11,34.54,0,19.57,379.94,164.67
+ORD-00395,2024-11-18,North,Agra,Retail,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,28,243.77,5,157.83,6484.28,2286.0
+ORD-00661,2024-11-18,North,Jaipur,Distributor,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,11,40.28,20,26.36,354.46,122.5
+ORD-00666,2024-11-18,South,Hyderabad,Retail,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,25,67.62,0,48.92,1690.5,467.5
+ORD-00681,2024-11-18,East,Bhubaneswar,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,38,34.16,20,25.14,1038.46,274.21
+ORD-00751,2024-11-18,West,Mumbai,Online,Household,Paper Products,P&G,Pampers Baby Wipes 72s,6,286.72,0,184.23,1720.32,614.94
+ORD-00369,2024-11-19,North,Jaipur,Retail,Beverages,Juices,Dabur,Real Orange Juice 1L,26,120.36,0,88.71,3129.36,822.9
+ORD-00076,2024-11-21,North,Chandigarh,Retail,Beverages,Juices,ITC,B Natural Pomegranate,8,126.89,5,95.09,964.36,241.68
+ORD-00637,2024-11-21,West,Mumbai,Online,Food,Snacks,PepsiCo,Kurkure Masala,9,14.84,0,8.35,133.56,58.41
+ORD-00042,2024-11-22,South,Coimbatore,Retail,Beverages,Hot Beverages,Tata,Tata Tea Premium 500g,4,215.24,10,153.61,774.86,221.87
+ORD-00409,2024-11-22,West,Surat,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,7,276.15,0,183.56,1933.05,648.13
+ORD-00785,2024-11-22,East,Patna,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,10,230.96,20,127.42,1847.68,828.32
+ORD-01018,2024-11-22,South,Hyderabad,Retail,Food,Staples,MDH,MDH Mixed Masala,4,81.5,0,44.83,326.0,146.68
+ORD-00346,2024-11-23,North,Lucknow,Online,Personal Care,Haircare,P&G,Pantene Pro-V 400ml,28,278.48,20,170.21,6237.95,2425.25
+ORD-00688,2024-11-24,North,Chandigarh,Online,Food,Staples,Tata,Tata Salt 1kg,16,25.23,0,14.65,403.68,169.28
+ORD-00577,2024-11-25,South,Coimbatore,Online,Food,Snacks,PepsiCo,Kurkure Masala,22,14.98,0,10.96,329.56,88.44
+ORD-00133,2024-11-26,North,Chandigarh,Online,Food,Instant Food,ITC,Sunfeast Pasta,16,34.24,0,19.39,547.84,237.6
+ORD-00157,2024-11-26,South,Chennai,Online,Household,Cleaning,P&G,Ariel Detergent 2kg,17,382.69,10,239.78,5855.16,2186.52
+ORD-00544,2024-11-26,East,Guwahati,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,31,209.18,20,150.51,5187.66,1455.02
+ORD-00879,2024-11-26,South,Coimbatore,Distributor,Food,Staples,Tata,Tata Salt 1kg,19,24.96,5,13.74,450.53,202.52
+ORD-00199,2024-11-27,North,Agra,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,25,211.47,20,124.86,4229.4,1732.2
+ORD-00230,2024-11-27,West,Mumbai,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,20,57.49,0,39.8,1149.8,353.8
+ORD-00807,2024-11-27,North,Lucknow,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,40,35.78,0,23.35,1431.2,497.2
+ORD-00941,2024-11-27,South,Kochi,Online,Personal Care,Haircare,P&G,Head & Shoulders 400ml,21,325.83,20,196.33,5473.94,2175.6
+ORD-01061,2024-11-28,West,Mumbai,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,17,58.96,10,43.93,902.09,229.96
+ORD-00604,2024-11-29,South,Kochi,Online,Household,Paper Products,Kimberly,Kleenex Tissues 200 sheets,1,146.87,0,106.39,146.87,40.48
+ORD-00942,2024-11-29,North,Agra,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,1,35.7,20,20.74,28.56,11.97
+ORD-00421,2024-12-01,North,Lucknow,Retail,Food,Snacks,PepsiCo,Kurkure Masala,4,14.96,10,8.42,53.86,23.54
+ORD-00580,2024-12-01,South,Hyderabad,Distributor,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,11,29.02,0,17.55,319.22,126.17
+ORD-00914,2024-12-01,West,Mumbai,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,19,20.91,5,11.82,377.43,164.07
+ORD-00378,2024-12-02,East,Ranchi,Online,Personal Care,Skincare,HUL,Lakme CC Cream,10,228.11,15,167.04,1938.94,519.1
+ORD-00586,2024-12-02,West,Surat,Online,Food,Snacks,Haldirams,Haldiram Bhujia,14,48.93,10,30.18,616.52,236.25
+ORD-00624,2024-12-02,East,Patna,Retail,Personal Care,Skincare,HUL,Lakme CC Cream,1,221.76,0,128.04,221.76,93.72
+ORD-00796,2024-12-02,West,Ahmedabad,Online,Beverages,Juices,Dabur,Real Orange Juice 1L,27,123.89,5,76.29,3177.78,1220.94
+ORD-00391,2024-12-03,East,Ranchi,Online,Household,Home Care,3M,Scotch Brite Scrub,20,36.13,0,21.0,722.6,302.6
+ORD-01166,2024-12-04,East,Ranchi,Retail,Household,Cleaning,Reckitt,Lizol Floor Cleaner 1L,12,164.91,15,117.95,1682.08,478.99
+ORD-00812,2024-12-05,East,Guwahati,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,10,119.39,20,77.69,955.12,333.6
+ORD-01095,2024-12-05,South,Chennai,Online,Food,Staples,Marico,Saffola Gold Oil 1L,4,173.36,5,98.0,658.77,286.37
+ORD-00170,2024-12-06,North,Lucknow,Retail,Household,Home Care,Godrej,Hit Spray 400ml,16,123.0,0,88.84,1968.0,546.56
+ORD-00016,2024-12-07,South,Hyderabad,Online,Personal Care,Haircare,HUL,Clinic Plus Shampoo 340ml,11,129.37,5,72.81,1351.92,591.05
+ORD-00479,2024-12-07,East,Ranchi,Retail,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,6,39.84,0,24.02,239.04,94.92
+ORD-00063,2024-12-08,West,Surat,Online,Food,Snacks,Haldirams,Haldiram Bhujia,16,48.61,5,33.19,738.87,234.38
+ORD-00622,2024-12-10,South,Hyderabad,Online,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,2,324.36,10,197.2,583.85,228.89
+ORD-00950,2024-12-10,West,Mumbai,Retail,Beverages,Cold Drinks,Coca-Cola,Limca 500ml,17,30.35,10,16.78,464.36,207.62
+ORD-00628,2024-12-11,South,Bangalore,Online,Beverages,Cold Drinks,Coca-Cola,Coca-Cola 750ml,4,39.7,0,21.98,158.8,70.88
+ORD-00762,2024-12-11,North,Lucknow,Online,Household,Cleaning,Reckitt,Harpic Toilet Cleaner,4,111.22,10,63.44,400.39,172.01
+ORD-00238,2024-12-12,West,Nagpur,Retail,Personal Care,Haircare,HUL,Sunsilk Shampoo 400ml,19,216.65,10,124.09,3704.72,1582.78
+ORD-00670,2024-12-12,North,Delhi,Retail,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,1,298.44,0,188.06,298.44,110.38
+ORD-01180,2024-12-12,South,Bangalore,Retail,Household,Home Care,Godrej,Hit Spray 400ml,27,119.1,5,72.72,3054.91,1189.65
+ORD-00924,2024-12-13,West,Ahmedabad,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,1,114.89,0,66.56,114.89,48.33
+ORD-01042,2024-12-13,South,Kochi,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,17,40.4,10,23.78,618.12,254.29
+ORD-00319,2024-12-14,North,Delhi,Retail,Household,Paper Products,P&G,Whisper Ultra Pads 30s,26,211.13,10,133.8,4940.44,1809.52
+ORD-00416,2024-12-14,North,Jaipur,Online,Household,Cleaning,HUL,Surf Excel Matic 2kg,21,371.76,20,223.64,6245.57,2488.42
+ORD-01031,2024-12-16,West,Surat,Online,Beverages,Cold Drinks,Coca-Cola,Sprite 500ml,12,34.97,5,20.64,398.66,163.36
+ORD-01049,2024-12-16,West,Surat,Distributor,Food,Staples,Adani Wilmar,Fortune Basmati Rice 5kg,32,244.26,10,174.75,7034.69,2001.89
+ORD-00094,2024-12-17,East,Kolkata,Distributor,Household,Home Care,Godrej,Good Knight Refill,49,70.46,0,49.25,3452.54,1039.29
+ORD-00837,2024-12-17,South,Hyderabad,Retail,Household,Paper Products,P&G,Bounty Paper Towels,16,182.88,0,101.19,2926.08,1307.04
+ORD-01073,2024-12-17,South,Bangalore,Retail,Food,Snacks,PepsiCo,Lay's Classic Salted,22,20.19,10,12.64,399.76,149.49
+ORD-01178,2024-12-17,East,Ranchi,Retail,Food,Snacks,PepsiCo,Kurkure Masala,10,15.03,0,10.91,150.3,41.2
+ORD-00721,2024-12-18,West,Surat,Retail,Household,Paper Products,P&G,Pampers Baby Wipes 72s,11,301.24,10,218.76,2982.28,816.55
+ORD-00859,2024-12-18,North,Jaipur,Retail,Household,Cleaning,HUL,Vim Dishwash Liquid 750ml,6,124.05,20,86.92,595.44,178.22
+ORD-00889,2024-12-18,South,Kochi,Online,Food,Instant Food,PepsiCo,Oats Quaker 500g,27,121.33,5,81.99,3112.11,1009.07
+ORD-00007,2024-12-19,North,Agra,Retail,Beverages,Cold Drinks,Coca-Cola,Thums Up 750ml,12,41.49,20,28.5,398.3,124.7
+ORD-00215,2024-12-21,South,Kochi,Distributor,Personal Care,Haircare,Marico,Parachute Coconut Oil 1L,29,318.92,10,192.09,8323.81,3310.26
+ORD-00186,2024-12-22,South,Kochi,Online,Personal Care,Oral Care,HUL,Close-Up Cool Mint 150g,19,63.62,20,46.39,967.02,261.9
+ORD-00379,2024-12-22,East,Ranchi,Retail,Beverages,Hot Beverages,HUL,Bru Gold Coffee 200g,3,303.62,0,178.34,910.86,375.84
+ORD-00813,2024-12-22,North,Lucknow,Online,Food,Staples,ITC,Aashirvaad Atta 5kg,30,235.47,5,133.25,6710.9,2913.27
+ORD-01092,2024-12-22,East,Patna,Distributor,Food,Instant Food,Nestle,Maggi 2-Minute Noodles,44,14.03,10,8.27,555.59,228.1
+ORD-00499,2024-12-23,South,Kochi,Distributor,Beverages,Hot Beverages,HUL,Lipton Yellow Label 250g,7,187.51,10,124.03,1181.31,399.92
+ORD-00904,2024-12-23,East,Bhubaneswar,Retail,Personal Care,Haircare,P&G,Head & Shoulders 400ml,15,324.03,0,192.43,4860.45,1974.0
+ORD-00736,2024-12-25,East,Ranchi,Retail,Food,Snacks,Parle,Parle-G Biscuits,23,10.04,0,6.57,230.92,79.81
+ORD-00381,2024-12-27,South,Chennai,Online,Personal Care,Oral Care,Colgate,Colgate Strong Teeth 200g,23,82.19,5,58.19,1795.85,524.4
+ORD-00928,2024-12-27,South,Kochi,Distributor,Personal Care,Skincare,HUL,Lakme CC Cream,70,217.31,0,128.73,15211.7,6200.6
+ORD-00729,2024-12-29,West,Pune,Distributor,Food,Instant Food,HUL,Knorr Soup Mix,77,34.84,0,20.25,2682.68,1123.43
+ORD-00798,2024-12-29,East,Guwahati,Retail,Beverages,Juices,PepsiCo,Tropicana Apple 1L,18,125.83,10,78.89,2038.45,760.43
+ORD-00227,2024-12-30,West,Mumbai,Online,Beverages,Hot Beverages,Nestle,Nescafe Classic 100g,17,295.13,20,184.98,4013.77,1498.04
+ORD-00398,2024-12-30,West,Ahmedabad,Distributor,Beverages,Hot Beverages,HUL,Red Label Tea 500g,46,259.45,15,161.31,10144.49,3837.27
+ORD-00948,2024-12-30,West,Surat,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,17,57.55,10,42.74,880.51,226.59
+ORD-01013,2024-12-30,East,Guwahati,Retail,Household,Home Care,3M,Scotch Brite Scrub,1,34.86,20,25.85,27.89,7.21
+ORD-01171,2024-12-30,South,Hyderabad,Online,Food,Snacks,PepsiCo,Kurkure Masala,11,15.12,15,10.38,141.37,44.32
+ORD-00679,2024-12-31,West,Surat,Retail,Personal Care,Skincare,HUL,Dove Beauty Cream Bar,17,60.34,0,44.42,1025.78,270.64
+ORD-00695,2024-12-31,South,Kochi,Retail,Food,Staples,Marico,Saffola Gold Oil 1L,14,178.87,15,103.69,2128.55,894.64
+ORD-01009,2024-12-31,East,Bhubaneswar,Distributor,Beverages,Juices,ITC,B Natural Pomegranate,18,130.23,5,72.46,2226.93,987.87
